@@ -1,0 +1,760 @@
+/*Commented by pushpa on 03/09/2015*/
+/*@-moz-document url-prefix() {
+    .main_container_right {
+    top:-665px;
+}
+}*/
+/*End*/
+
+.main_container_right {
+top: 40px;
+right: 0px;
+min-height:675px
+}
+.desktop {
+	
+}
+.mobile_ham {
+	display: none;
+}
+
+.sidebarmenu li a span{
+	display:none;
+}
+
+.container_middle_inner > div {
+background-color: #eff6fc;
+padding: 0px;
+padding-bottom: 15px;
+}
+
+.loan .box{
+	background-color: white;
+	font-family: seui;
+padding-bottom: 5px;
+	
+}
+.death_disability_benefits .box {
+background-color: white;
+font-family: seui;
+padding-top: 5px;
+padding-bottom: 5px;
+}
+.loan .box > div >div , .death_disability_benefits .box  > div,.death_disability_benefits .box  > div>div{
+padding-left:0;	
+padding:3px 0px;
+}
+
+.loan .box div , .death_disability_benefits .box div{
+padding-left:0;	
+}
+.loan .box div.blue_text p, .death_disability_benefits .box div.blue_text p {
+padding-left:15px;	
+}
+
+.loan .box1{
+}
+.loan .box2{
+	
+}
+.loan .padding_box, .death_disability_benefits .padding_box{
+	padding-top:0px;
+	padding-left:0px;
+	display:inline-flex;
+}
+.loan .padding_box1{
+	
+}
+.loan .padding_box2{
+	padding-right:0px;
+}
+.align_right {
+	text-align :right;
+}
+.blue_text {
+	color: #db8808;
+	padding:3px 3px;
+	
+	font-weight:bold;
+}
+.death_disability_benefits .inner_loan{
+	padding:0px;
+}
+.loan .border_top , .death_disability_benefits .border_top{
+	border-top:solid 1px #eee;
+}
+
+/*Commented by pushpa on 03/09/2015*/
+
+
+/*Commented by pushpa on 03/09/2015, added below one */
+/*@media ( max-width : 500px) {*/
+/*End*/
+
+/*Commented by pushpa on 30/11/2016, added below one for DronaHq*/
+            /*.logo_img
+            {
+                        display : none;
+            }*/
+
+
+
+
+
+
+/*Added by pushpa on 03/09/2015 as per ganesh changes done*/
+/*-----------------------R.GANESH 24Th Aug 2015-----------------------------*/
+
+@media all and (max-width:1024px)
+{
+html,body
+{
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    min-height: 100%;
+}
+.container-fluid.main_container {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    min-height: 100%;
+}
+
+
+.main_container_body
+
+{
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    min-height: 100%;
+    padding-top: 40px;
+}
+}
+
+@media all and (max-width:770px) {
+
+.sidebarmenu li a span {
+  display: inline !important;
+margin: 0px 0px 0px 3px;
+text-transform: uppercase;
+color: #FAA727;
+font-size: 11px;
+}
+		.fin_rep_stt,.fin_decl_stt,.fin_loan_stt,.fin_decl_Comp{
+       margin: 3px 0px 0px 2px ;
+	   float:left;
+  
+}
+img.logo_img {
+    display: none;
+}
+	ul.sidebarmenu li {
+    text-align: left;
+	padding-top:10px;
+}
+	/*End*/
+
+
+	.mobile{
+	
+	}
+	.sidebarmenu li a span{
+	display:block;
+}
+	
+	.mobile_ham {
+		display: block;
+		position: absolute;
+		right: 2%;
+		top: 13px;
+		cursor: pointer;
+	}
+	.sidebarmenu1 a img {
+		display: none;
+	}
+	.sidebarmenu {
+		width: 100%;
+		/* height: auto; */
+		display:none;
+		z-index:10;
+	}
+	.sub_sidebarmenu1 {
+		/* height: auto; */
+		width: 100%;
+		z-index:10;
+		display:none;
+	}
+	.sub_sidebarmenu {
+		/* height: auto;
+		 */width: 100%;
+		z-index:10;
+        /*Commented by pushpa on 10/05/2016*/
+		/*display:none;*/
+        /*End*/
+        /*Commented by pushpa on 03/09/2015*/
+            left: 0px;
+    padding-top: 0px;
+    /*End*/
+	}
+	.container_middle {
+position: relative;
+ margin-left: 0px; 
+margin-right: 0px;
+}
+.container_middle_inner {
+padding: 5px 5px;
+}
+.container_middle_inner > div{
+
+display:none;
+}
+	ul.sidebarmenu1  li {
+        /*Commented by pushpa on 03/09/2015*/
+/*padding: 3% 4%;*/
+padding: 10px 10px;
+/*End*/
+height: 45px;
+background-color: #2f2e3c;
+border-bottom-style: double;
+border-bottom-color: #1c1c1c;
+border-bottom-width: 2px;
+text-align: left;
+background-image: url(../images/arrow_off.png);
+background-repeat: no-repeat;
+background-position: 95% 50%;
+box-shadow: inset 20px 4px 50px -13px black;
+}
+
+.cumulative_table{
+	display: inline-block;
+	
+}
+
+
+
+	div#page1 {
+    padding-top: 5px;
+	/*padding-top: 45px;*/
+}
+    html,body
+    {
+        position:absolute;
+        width:100%;
+        min-height:100%;
+        left:0px;
+        top:0px;
+    }
+    .main_container_body
+    {
+        position:absolute;
+        width:100%;
+        min-height:100%;
+        left:0px;
+        top:0px;
+    }
+    .container-fluid.main_container
+    {
+        position:absolute;
+        width:100%;
+        min-height:100%;
+        left:0px;
+        top:0px;
+    }
+    .sidebarmenu
+    {
+       position:absolute;
+        width:100%;
+        min-height:100%;
+        left:0px;
+        top:0px;
+    }
+
+
+	body.MainMenuMode .sidebarmenu{
+    display:block;
+}
+
+
+body.MainMenuMode .sub_sidebarmenu
+{
+    display:none !important;
+}
+
+body.MainMenuMode .container-fluid.container_middle 
+{
+    display:none !important;
+}
+
+
+
+
+
+
+	body.SubMenuMode .sidebarmenu{
+    display:none !important;
+}
+
+
+body.SubMenuMode .sub_sidebarmenu
+{
+    display:block !important;
+}
+
+body.SubMenuMode .container-fluid.container_middle
+{
+    display:none !important;
+}
+
+
+
+
+	body.ContentMode .sidebarmenu{
+    display:none !important;
+}
+
+
+body.ContentMode .sub_sidebarmenu
+{
+    display:none !important;
+}
+
+body.ContentMode .container-fluid.container_middle
+{
+    display:block !important;
+}
+
+
+
+ul.col-lg-12.col-md-12.col-sm-12.sidebarmenu1 {
+    padding-top: 0px;
+}
+
+
+.mobile_ham {
+    position: absolute;
+    right: 11px;
+    width: 34px;
+    height: 30px;
+    top: 4px;
+}
+
+.mobleHamBar {
+    position: relative;
+    width: 90%;
+    float: none;
+    margin: 0 auto;
+    min-height: 4px;
+    background-color: white;
+    margin-top: 5px;
+    border-radius: 90px;
+}
+
+}
+
+
+
+
+
+/* added by jp/vaishali/rupali/suri code start*/
+@media all and (max-width : 740px) and (min-width :580px){
+	
+
+.popPush{position: absolute !important;
+    top: 10px !important;}
+
+}
+
+@media all and (max-width : 720px) {
+	
+.web_dialog {
+    width: 667px !important;
+    margin-left: -335px !important;
+	
+}
+
+
+}
+
+
+
+
+
+@media all and (max-width : 640px) {
+    img.logo_img {
+    display: none;
+}
+	.col-lg-12.col-md-12.col-sm-12.col-xs-12 {
+    padding-left: 0;
+    padding: 8px 1px;
+    
+}
+ul.col-lg-12.col-md-12.col-sm-12.col-xs-12.sub_my_fin_stat {
+    margin-top: 29px;
+}
+.table_scroll_wbp{
+		width:100% !important;
+	}
+
+	.loan .box1 {
+    width: 537px;
+	    float: left;
+
+}
+.loan .box2 {
+    width: 537px;
+	    float: left;
+
+}
+.loan .padding_box2 {
+   
+    margin-top: 7px;
+}
+
+	body{
+	font-family:"Arial" , "Helvetica" !important;
+	
+}
+.web_dialog {
+    width: 584px !important;
+    height: 324px !important;
+    margin-left: -292px !important;
+    margin-top: -164px !important;
+	    top: 56%;	
+}
+
+}
+@media only screen and (max-width: 568px) {
+	.popheight{
+		height: 200px;
+		width: 100%;
+		float: left;
+		overflow-y: scroll;
+	}
+	.btnclass{
+	width:130px !important;
+	
+	}
+	.web_dialog {
+			    top: 55% !important;
+			    height: 306px !important;
+	}
+	.loan .padding_box1, .loan .padding_box2 {
+    width: 100%;
+    padding-right: 0px;
+}
+	.loan .box1, .loan .box2{
+    width: 100%;
+	}
+	.table_scroll_wbp{
+		width:100% !important;
+	}
+}
+@media all and (max-width : 500px) {
+	.popheight{
+		height: auto;
+		width: auto;
+		float: none;
+		overflow-y: none;
+	}
+	/*.mobile{
+	
+	}*/
+	.mobile_ham {
+		display: block;
+		position: absolute;
+		right: 2%;
+		top: 13px;
+		cursor: pointer;
+	}
+	.sidebarmenu1 a img {
+		display: none;
+	}
+	.sidebarmenu {
+		width: 100%;
+		height: auto;
+		display:none;
+	}
+	.sub_sidebarmenu1 {
+		/* height: auto; */
+		width: 100%;
+		
+		display:none;
+	}
+	.sub_sidebarmenu {
+		/* height: auto; */
+		width: 100%;
+		/*Commented by pushpa on 10/05/2016*/
+		/*display:none;*/
+        /*End*/
+	}
+	.container_middle {
+position: relative;
+ margin-left: 0px; 
+margin-right: 0px;
+}
+.container_middle_inner {
+padding: 5px 5px;
+}
+.container_middle_inner > div{
+
+display:none;
+}
+	ul.sidebarmenu1  li {
+padding: 3% 4%;
+height: 45px;
+background-color: #2f2e3c;
+border-bottom-style: double;
+border-bottom-color: #1c1c1c;
+border-bottom-width: 2px;
+text-align: left;
+background-image: url(../images/arrow_off.png);
+background-repeat: no-repeat;
+background-position: 95% 50%;
+box-shadow: inset 20px 4px 50px -13px black;
+}
+}
+@media all and (min-width:480px)
+{
+	
+.death_disability_benefits .padding_box {
+  
+    float: left;
+}
+.col-lg-12.col-md-12.col-sm-12.col-xs-12 {
+  
+    float: left;
+}
+.death_disability_benefits .box {
+    float: left;
+}
+.loan .box1 {
+	    float: left;
+   
+}
+.loan .box2 {
+	    float: left;
+   
+    
+}
+}
+@media all and (max-width:480px)
+{
+	
+.death_disability_benefits .padding_box {
+  
+    float: left;
+}
+.death_disability_benefits .box {
+    float: left;
+}
+.col-lg-12.col-md-12.col-sm-12.col-xs-12 {
+  
+    float: left;
+}
+	.popheight{
+		height: auto;
+		width: auto;
+		float: none;
+		overflow-y: none;
+	}
+		.head_vehcial {
+    padding-top: 0px;
+    padding-bottom: 0px;
+}
+		.col-lg-12.col-md-12.col-sm-12.col-xs-12 {
+    padding-left: 0;
+    padding: 8px 1px;
+    
+}
+	div#divStLoan {
+    padding-right: 56px;
+}
+.web_dialog {
+    height: 276px !important;
+}
+
+
+}
+
+@media all and (max-width:450px)
+{
+	.popheight{
+		height: auto;
+		width: auto;
+		float: none;
+		overflow-y: none;
+	}
+	.web_dialog {
+    width: 378px !important;
+    margin-left: -188px !important;
+    height: 650px !important;
+    margin-top: -321px !important;
+}
+	.mobile_ham {
+    top: 1px;
+}
+.title_bar.main_container_header span {
+    font-size: 22px;
+}
+}
+@media all and (max-width:360px)
+{
+    img.logo_img {
+    display: none;
+}
+	ul.col-lg-12.col-md-12.col-sm-12.col-xs-12.sub_my_fin_stat {
+    margin-top: 29px;
+}
+div#divStLoan {
+    padding-right: 0px !important;
+}
+	.popheight{
+		height: auto;
+		width: auto;
+		float: none;
+		overflow-y: none;
+	}
+	.container-fluid.main_container {
+    overflow-x: hidden;
+    overflow-y: scroll;
+}
+	.ssweb_dialog{
+		width: 320px !important;
+		    margin-left: -160px !important;
+	}
+	.loan .box1 {
+    width: 320px;
+	float:left;
+}
+.loan .box2 {
+    width: 320px;
+	float:left;
+}
+	body{
+	font-family:"Arial" , "Helvetica" !important;
+	
+}
+
+	.col-lg-12.col-md-12.col-sm-12.col-xs-12.page.provident_fund
+	{
+    width: 500px;
+}
+.container-fluid {	
+    float: left;
+    width: 100%;
+    overflow-x: scroll;
+}
+.ViewLINK {
+    top: -31px !important;
+    right: -4% !important;
+}
+#divviewoffshore {
+    width: 350px !important;
+    float: left;
+    margin-left: 1px;
+}
+/* .col-lg-1.col-md-1.col-sm-1.sidebarmenu {
+    display: none !important;
+}
+.main_container_body.left_main_finance .sub_sidebarmenu {
+    display: none !important;
+} */
+.mobile_ham {
+    top: 4px;
+ 
+}
+.loan .padding_box, .death_disability_benefits .padding_box {
+  
+    padding-right: 0px;
+}
+
+table#Dec_tab {
+    width: auto !important;
+    overflow-x: scroll !important;
+}
+.table_scroll_wbp{
+	    width: 100% !important;
+    height: 440px !important;
+    overflow-x: scroll !important;
+}
+.web_dialog {
+	    width: 348px !important;
+    margin-left: -175px !important;
+    height: 400px !important;
+    margin-top: -211px !important;
+}
+.title_bar.main_container_header span {
+    font-size: 20px;
+}
+}
+@media only screen and (max-width: 320px) {
+
+		.container-fluid.main_container {
+     overflow-x: hidden !important;
+	 overflow-y: scroll !important;
+	 height:1200px !important
+}
+
+	
+
+.death_disability_benefits .box {
+    float: left;
+}
+.death_disability_benefits .padding_box {
+  
+    float: left;
+}
+.col-lg-12.col-md-12.col-sm-12.col-xs-12 {
+  
+    float: left;
+}
+.loan .box1 {
+    width: 276px;
+    float: left;
+}
+.loan .box2 {
+    width: 276px;
+    float: left;
+}
+div#divStLoan {
+    padding-right: 0px !important;
+}
+	.popheight{
+		height: auto;
+		width: auto;
+		float: none;
+	
+	}
+
+	.btnclass{
+	    width: 117px !important;
+		    font-size: 11px;
+			background: -webkit-linear-gradient(top, #4a4d56, #202028) !important;
+	}
+	.new_right{
+		margin-right:0px !important;
+	}
+	.web_dialog {
+			width: 310px !important;
+			margin-left: -155px !important;
+			     height: 556px !important;
+			top: 39% !important;
+	}
+	.popBtnStyle {
+   
+    bottom: 101px !important;
+	}
+	tbody#SalHistory td {
+    font-size: 11px !important;
+}
+.ssweb_dialog {
+    width: 290px !important;
+    margin-left: -145px !important;
+}
+}
+/* added by jp/vaishali/rupali/suri code end*/

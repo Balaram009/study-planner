@@ -1,0 +1,98 @@
+
+
+
+function prepareConditionalNavigationForFinstat() {
+	if (location.href.search(/showsubmenu/) >= 0) {
+		$("body").removeClass("ContentMode").addClass("subMenuMode").removeClass("MainMenuMode");
+	}
+	else {
+		$("body").removeClass("ContentMode").removeClass("subMenuMode").addClass("MainMenuMode");
+	}
+	$('.my_fin_stat').click(function() {
+		$("body").removeClass("ContentMode").addClass("subMenuMode").removeClass("MainMenuMode");
+	});
+
+	$('.my_asset').click(function() {
+		$('.sub_sidebarmenu1').show('slide', { direction: 'left' }, 200);
+	});
+	$('.sub_sidebarmenu li,.sub_sidebarmenu1 li').click(function() {
+		var id = $(this).children('a').data().id;
+		//console.log(id + " clicked");
+		$("." + id).show();
+		$("body").addClass("ContentMode").removeClass("subMenuMode").removeClass("MainMenuMode");
+	});
+}
+ $(document).ready(function(){  
+	$('.sub_sidebarmenu li').removeAttr('role');
+     $('.sub_sidebarmenu li > a').attr('aria-selected',false);
+		 $('.sub_sidebarmenu li > a').removeAttr('aria-label');
+                     $('.sub_sidebarmenu ul').attr('role','tablist');
+                       $('.sub_sidebarmenu li > a').attr('role','tab');
+                      //added by vankudoth 8Dec23 accessibility bug 
+	
+});
+
+function prepareSubmenuClick() {
+	$('.sub_sidebarmenu li,.sub_sidebarmenu1 li').unbind().click(function() {
+		$("body").addClass("ContentMode").removeClass("subMenuMode").removeClass("MainMenuMode");
+		var id = $(this).children('a').data().id;
+		//console.log(id + " clicked");
+		var all_a = $(this).parent().find("a");
+		$.each(all_a, function(index, a) {
+			$(a)[0].style.color = "#767877";
+			$(a)[0].removeAttribute('aria-label');
+		});
+		$(this).children('a')[0].style.color = "white";
+		//$(this).children('a')[0].setAttribute('aria-label', 'selected');//
+		$(this).find('a').attr('aria-selected',true);
+		$('.container_middle_inner>div').hide();
+		$("." + id).show();
+		//console.log("menu ID clicked >>"+id);
+		if (id == "salary") {
+			LoadSalary();
+		}
+		if (id == "wbp"){
+			//LoadWBP();
+			//added by mohan on 24Mar2022 for WBP service fix
+			LoadWBP();
+	    }
+		if (id == "medical")
+			LoadMedical();
+		if (id == "move_car")
+			Movecar();
+		if (id == "leave_encash")
+			LoadLeaveEncashment();
+		if (id == "loan")
+			LoadLoan();
+		if (id == "provident_fund")
+			LoadProvidentFund();
+		if (id == "pension")
+			//Pension();	
+			LoadPension();
+		if (id == "graduity")
+			LoadGraduity();
+		if (id == "death_disability_benefits")
+			//DDB();
+			LoadDDB();
+		if (id == "survivor")
+			LoadSurvivorBenefit();
+		if (id == "salary_history")
+			LoadSalaryHistory();
+		if (id == "f_e")
+			//Funiture_Equp();
+			LoadFAE();
+		if (id == "pdf")
+			LoadPDF();
+	});
+}
+$(document).ready(function() {
+	prepareConditionalNavigationForFinstat();
+	prepareSubmenuClick();
+	$(".mobile_ham").click(function() {
+		$("body").removeClass("ContentMode").removeClass("subMenuMode").addClass("MainMenuMode");
+	});
+
+	//$(".sub_sidebarmenu li#sm_salary").trigger("click");
+	//$(".sub_sidebarmenu li#Li1").trigger("click");
+	//$("#Salary").trigger("click");
+});

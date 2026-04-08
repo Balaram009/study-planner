@@ -1,0 +1,91 @@
+.trn td
+{
+	border-top: 0px !important; 
+}
+@font-face
+{
+	src:url(../fonts/segoeui.ttf);
+	font-family:seui;
+}
+.medical .title
+{
+	background-color:#00acec;
+	padding-top:10px;
+		font-family:seui;
+	color:#FFF;
+}
+
+.bg-pink
+{
+	background-color:#FFDDCB;
+}
+.bg-green
+{
+	background-color:#d4e5af;
+}
+.medical table tr td:nth-child(2), .medical table tr td:nth-child(2) {
+	float:right;
+}
+.medical .button
+{
+	background-color:#aae2f9;
+		font-family:seui;
+
+}
+.medical .pz
+{
+	padding: 0px;
+}
+.medical .colz
+{
+	background-color:#f2fafd;
+		font-family:seui;
+
+}
+.medical table tr td
+{
+	padding: 10px;
+	border-top:0px;
+}
+.medical .section2 table tr td {
+padding: 3px;
+border-top: 0px;
+}
+.medical .sm_box
+{
+	background-color:#aae2f9;
+	margin-left: 30px;
+		font-family:seui;
+
+}
+.medical .tab_col
+{
+	background-color:#ffffff;
+		font-family:seui;
+}
+.tp_bor
+{
+	border-top:#555 solid thin;
+		font-family:seui;
+}
+.colo
+{
+	color:#00adec !important;
+	padding-left:15px;
+}
+.norm
+{
+		color:#000;
+}
+.bold
+{
+		font-family:seui;
+		font-weight:bold;
+}
+.no-pad{
+		padding:0px;	
+}
+.pl
+{
+		padding-left:15px;
+}

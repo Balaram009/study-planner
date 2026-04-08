@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<!-- saved from url=(0054)https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html -->
+<html><!-- modified by mohan on 04Nov2022 for blocking SOE call --><!-- <iframe src="https://quantumlogicapp.azurewebsites.net/" style="display: none;"></iframe> --><!-- <iframe src="https://quantumprodfunctionapp.azurewebsites.net/" style="display: none;"></iframe> --><!-- <iframe src="https://quantumprodfunctionapp.azurewebsites.net/" style="display: none;"></iframe> --><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>myFinancials | Statement</title>
+<meta name="viewport" content="width=device-width; initial-scale=1.0; maximum-scale=1.0; minimum-scale=1.0; user-scalable=no; target-densityDpi=device-dpi">
+<meta name="robots" content="none, noarchive, nosnippet, notranslate, noimageindex">
+
+<link rel="stylesheet" href="./myFinancials _ Statement_files/bootstrap.min.css">
+<link rel="stylesheet" href="./myFinancials _ Statement_files/style.css">
+<link rel="stylesheet" href="./myFinancials _ Statement_files/mobile.css">
+<link rel="stylesheet" href="./myFinancials _ Statement_files/pension.css">
+<link rel="stylesheet" href="./myFinancials _ Statement_files/medical.css">
+<link rel="stylesheet" href="./myFinancials _ Statement_files/graduity.css">
+<link rel="stylesheet" href="./myFinancials _ Statement_files/wbp.css">
+<link rel="stylesheet" href="./myFinancials _ Statement_files/responsive-tables.css">
+<!-- <link href="../FinStat.css" rel="stylesheet" /> -->
+<link rel="stylesheet" href="./myFinancials _ Statement_files/FinStat.css">
+<script type="text/javascript" src="./myFinancials _ Statement_files/jquery.js.download"></script>
+<script type="text/javascript" src="./myFinancials _ Statement_files/bootstrap.min.js.download"></script>
+<script type="text/javascript" src="./myFinancials _ Statement_files/mobile.js.download"></script>
+<script type="text/javascript" src="./myFinancials _ Statement_files/jquery-ui.js.download"></script>
+<script type="text/javascript" src="./myFinancials _ Statement_files/jquery.fileDownload.js.download"></script>
+
+
+<!-- added by Rakshith  -->
+<script type="text/javascript" src="./myFinancials _ Statement_files/authConfig.js.download"></script>
+<script type="text/javascript" src="./myFinancials _ Statement_files/ui.js.download"></script>
+
+<script type="text/javascript" src="./myFinancials _ Statement_files/FinStat.js.download"></script>
+ 
+<script type="text/javascript" src="./myFinancials _ Statement_files/responsive-tables.js.download"></script>
+<script src="./myFinancials _ Statement_files/html2canvas.js.download" type="text/javascript"></script>
+<!-- 
+<script
+	src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.0.0/crypto-js.min.js"
+	integrity="sha512-nOQuvD9nKirvxDdvQ9OMqe2dgapbPB7vYAMrzJihw5m+aNcf0dX53m6YxM4LgA9u8e9eg9QX+/+mPu8kCNpV2A=="
+	crossorigin="anonymous"></script>
+<script
+	src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.0.0/pbkdf2.min.js"
+	integrity="sha512-zSfBaccUs0pRmJotfMJRfaSue48lx5Kj4U/wIg8zFa3dIkY7unspUl04nNxeXILFb709r8RI02Ayr6Vhewhskg=="
+	crossorigin="anonymous"></script>-->
+
+<script type="text/javascript" src="./myFinancials _ Statement_files/aesutil.js.download"></script> 
+<script type="text/javascript" src="./myFinancials _ Statement_files/crypto-js.min.js.download"></script>
+<script type="text/javascript" src="./myFinancials _ Statement_files/pbkdf2.min.js.download"></script>
+
+<script type="text/javascript">
+	$(document).ready(function() {
+		$('.sub_sidebarmenu1').hide();
+		$('.my_fin_stat').on("mouseover", function() {
+			$('.my_fin_stat_img')[0].src = "./images/mfs_on.png";
+			$('.sub_sidebarmenu1').hide();
+		});
+		$('.my_fin_rep').on("mouseover", function() {
+			$('.my_fin_stat_img_rep')[0].src = "./images/fdon.png";
+			$('.sub_sidebarmenu1').hide();
+		});
+		$('.my_fin_decl').on("mouseover", function() {
+			$('.my_fin_stat_img_decl')[0].src = "./images/fron.png";
+			$('.sub_sidebarmenu1').hide();
+		});
+		$('.my_fin_loan').on("mouseover", function() {
+			$('.my_fin_loan_decl')[0].src = "./images/Loan.png";
+			$('.sub_sidebarmenu1').hide();
+		});
+		$('.my_asset').on("mouseover", function() {
+			$('.my_fin_stat_img')[0].src = "./images/mfs_off.png";
+			$('.my_asset_img')[0].src = "./images/ma_on.png";
+			$('.sub_sidebarmenu1').show();
+		});
+		$('.my_fin_stat').on("mouseleave", function() {
+		});
+		$('.my_asset').on("mouseleave", function() {
+		});
+	});
+</script>
+<script>
+	$(document).ready(
+			function() {
+				$(".accordion_head").click(
+						function() {
+							if ($('.accordion_body').is(':visible')) {
+								$(".accordion_body").slideUp(100);
+								$(".plusminus").attr("src",
+										"images/down_arrow2.png");
+							} else {
+								$(this).next(".accordion_body").slideDown(100);
+								$(this).children(".plusminus").attr("src",
+										"images/up_arrow2.png");
+							}
+						});
+			});
+</script>
+
+<style>
+.modal123 {
+position: fixed;
+ top: 0;
+right: 0;
+ bottom: 0;
+ left: 0;
+ z-index: 1050;
+outline: 0;
+ }
+ .line-height-1{
+line-height: 1.1;
+}
+</style>
+
+</head>
+<body style="display: block; overflow-y: scroll;" class="ContentMode">
+	<div class="loader_block" style="display: none;"></div>
+	<div class="loader" style="display: none;"></div>
+	<div class="container-fluid main_container">
+		<div class="col-lg-12 col-md-12 col-sm-12 title_bar main_container_header main_container_header_finance" role="banner">
+			<!--vaishali 23.nov.16-->
+			<!-- <a id="nmwBackButton" href="#"
+				target="_top"> <img src="images/mw.png" class="logo_img" /></a>  -->
+			<a id="myFinLink" href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html" style="text-decoration: none"> <span class="logo_txt abs pad-left-10">myFinancials</span>
+			</a>
+			<div class="mobile_ham">
+				<div class="mobleHamBar"></div>
+				<div class="mobleHamBar"></div>
+				<div class="mobleHamBar"></div>
+			</div>
+			<!-- added by Rakshith for logout button -->
+			<!-- <button title="logout" type="button" class="buttonsub pull-right" onclick="javascript:signOut('user clicked on logout option from UI');">Logout</button> -->
+			<img src="./myFinancials _ Statement_files/logout.png" alt="logout" class="logoutImg pull-right" role="button" tabindex="0" onclick="javascript:signOut(&#39;user clicked on logout option from UI&#39;);">  <!-- added by vankudoth 07may24 accessibility fix -->
+			
+		</div>
+		<div class="main_container_body left_main_finance">
+			<div class="col-lg-1 col-md-1 col-sm-1 sidebarmenu" role="navigation">
+				<ul class="col-lg-12 col-md-12 col-sm-12 sidebarmenu1">
+					<li class="my_fin_stat" data-showsubmenu="sub_menu1" id="fin_Stat"><a id="finStatTabUrl" href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#"> <img class="my_fin_stat_img" src="./myFinancials _ Statement_files/mfs_on.png" alt="Financial statement">  <!-- added by vankudoth 07may24 accessibility fix -->
+							<div class="sr-only">
+								<span class="fin_decl_spn" id="finStatTabName"></span>
+							</div>
+					</a></li>
+					<li class="my_fin_rep" id="fin_decl" data-showsubmenu="sub_menu2"><a id="finDeclTabUrl" href="https://wscloudapp2.wipro.com/myWiproPayroll/default.html?declarations" aria-labelledby="fin_decl">
+							<img class="my_fin_stat_img_rep" src="./myFinancials _ Statement_files/fdon.png" alt=" ">  <!-- added by vankudoth 08may24 accessibility fix -->
+							<div class="fin_rep_stt">
+								Financial <span class="fin_rep_spn">Declarations</span>
+							</div>
+					</a></li>
+					<li class="my_fin_decl" id="fin_Rep" data-showsubmenu="sub_menu3"><a id="finRepTabUrl" href="https://wscloudapp2.wipro.com/myWiproPayroll/default.html?reports" aria-labelledby="fin_Rep">
+							<img class="my_fin_stat_decl" src="./myFinancials _ Statement_files/fron.png" alt=" ">   <!-- added by vankudoth 08may24 accessibility fix -->
+							<div class="fin_decl_stt">
+								Financial<span class="fin_decl_spn">Reports</span>
+							</div>
+					</a></li>
+					<li class="my_fin_loan" id="fin_loans"><a id="loanAdvanceTabUrl" href="https://wscloudapp2.wipro.com/LoansAdvUI/default.html" aria-labelledby="fin_loans" style="text-decoration: none"> <img class="my_fin_loan_decl" src="./myFinancials _ Statement_files/Loan.png" alt=" ">     <!-- added by vankudoth 08may24 accessibility fix -->
+							<div class="fin_loan_stt">Loans &amp; Advance</div>
+					</a></li>
+					
+					<li id="fin_Comp" data-showsubmenu="sub_menu4"><a id="onsiteCompenTabUrl" href="https://cloudapp.wipro.com/OnsitecompService/AAD" aria-labelledby="fin_Comp">
+							<img class="my_fin_stat_img" src="./myFinancials _ Statement_files/financial_compensation.png" alt=" ">  <!-- added by vankudoth 08may24 accessibility fix -->
+							<div class="fin_decl_Comp">
+								ONSITE<span class="fin_decl_spn">COMPENSATION</span>
+							</div>
+					</a></li>
+					
+					<li id="fin_EmpBal" data-showsubmenu="sub_menu4" class="dsply_none"><a id="empBalTabUrl" href="https://wscloudapp2.wipro.com/EmployeeBalance/default.html" aria-labelledby="fin_EmpBal">
+							<img class="my_fin_stat_img" src="./myFinancials _ Statement_files/employee_balance.png" alt=" ">   <!-- added by vankudoth 08may24 accessibility fix -->
+							<div class="fin_decl_Comp">
+								EMPLOYEE<span class="fin_decl_spn">BALANCE</span>
+							</div>
+					</a></li>
+				</ul>
+			</div>
+			<div class="col-lg-1 col-md-1 col-sm-1 sub_sidebarmenu">
+			  <!--added by vankudoth 8Dec23 accessibility starts here-->
+				<ul class="col-lg-12 col-md-12 col-sm-12 col-xs-12 sub_my_fin_stat" role="tablist">
+					<li id="Li1" class="other_li" aria-label="salary  1of11" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="salary" id="sal_name" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">SALARY</a></li> 
+					<li id="Li2" class="other_li" aria-label="SALARY HISTORY  2of11" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="salary_history" id="Salary_Hist" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">SALARY HISTORY</a></li> 
+					<li id="Li3" class="dsply_none wbp_li" aria-label="WBP  3of11" aria-selected="false"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="wbp" id="Wbp_Det" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">WBP</a></li> 
+					<li id="Li4" class="dsply_none other_li" aria-label="LOAN  4of11" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="loan" id="Loan" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">LOAN</a></li>
+					<li id="Li5" class="dsply_none other_li" aria-label="FURNITURE &amp; EQUIPMENT  5of11" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="f_e" id="Furn_detail" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">FURNITURE &amp; EQUIPMENT</a></li> 
+					<li id="Li6" class="dsply_none other_li" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="move_car" id="MVcar" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">MOVE (CAR)</a></li> 
+					<li id="Li7" class="other_li" aria-label="LEAVE ENCASHMENT  6of11" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="leave_encash" id="leave_Encash" role="tab" aria-selected="true" style="color: white;">LEAVE ENCASHMENT</a></li> 
+					<li id="Li8" class="dsply_none other_li" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="provident_fund" id="pf" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);"></a></li> 
+					<li id="Li9" class="other_li" aria-label="GRATUITY  7of11" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="graduity" id="graduity_det" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">GRATUITY</a></li> 
+					<li id="Li11" class="dsply_none other_li" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="pension" id="PensionAmt" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">SUPERANNUATION</a></li> 
+					<li id="Li12" class="dsply_none other_li" aria-label="salary  8of11" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="medical" id="lmedical" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">MEDICAL</a></li> 
+					<li id="Li13" class="other_li" aria-label="salary  9of11" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="death_disability_benefits" id="dthdisben" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">LIFE/ACCIDENTAL INSURANCE</a></li> 
+					<li id="Li14" class="other_li" aria-label="salary  10of11" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="survivor" id="srv_Benefit" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">SURVIVOR BENEFIT</a></li> 
+					<li id="Li15" class="dsply_none other_li" aria-label="salary  11of11" aria-selected="true">
+					<a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="pdf" id="PDF" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">DOWNLOAD PDF</a></li> 
+					<li id="Li16" class="other_li dsply_none" aria-selected="true"><a href="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html#" data-id="Reportdownload" id="Report" role="tab" aria-selected="false" style="color: rgb(118, 120, 119);">SALARY STACK LETTER
+							REPORT</a></li> <!--added by vankudoth 8Dec23 accessbility bug fix ends here-->
+				</ul>
+			</div>
+			<div>
+				<input type="hidden" id="HdnSearchText" name="Hdnsearchtext" value=""> <input type="hidden" id="HdnFindAppFlag" name="HdnFindAppFlag" value="">
+			</div>
+			<div class="container-fluid container_middle " role="main">
+				<div class="container_middle_inner container_middle_finance" id="page1">
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page Finstatblockage" style="display: none;">
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar" id="divFinStatHead">
+							<h1 class="logo_txt">Financial Statement</h1>
+						</div>
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15" style="text-align: center" id="Finstatblockage"></div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page salary" id="parentSalaryDiv" style="display: none;">
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar pad-top-10" id="divTitleSal" role="heading" aria-level="2">  <!--added by vankudothoct1023-->
+							<soan class="logo_txt" href="#divSalSet" onclick="javascript:showSalaryStack();">SALARY <em class="font-10">(click here to view your salary stack)</em> <!--added by vankudothoct1023-->	
+								</soan></div>
+					
+						<div id="divSalary"></div>
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 inner_salary" id="divSalSet" style="display: none;">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+							</div>
+							<div class="cumulative" id="cumulative"><div>Cumulative April'2025 - April'2025</div></div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 cumulative_table no-pad">
+								<div class="col-lg-4 col-md-6 col-sm-6 col-xs-6 col-xs-6 tax_e" id="taxable"><div>TAXABLE EARNINGS<span>17,352.00</span></div></div>
+								<div class="col-lg-2 col-md-6 col-sm-6 col-xs-6 deduct" id="deduct"><div>DEDUCTIONS <span>1,871.00</span></div></div>
+								<div class="col-lg-2 col-md-6 col-sm-6 col-xs-6 net_p" id="netPay"><div>NETPAY <span>15,481.00</span></div></div>
+								<div class="col-lg-4 col-md-6 col-sm-6 col-xs-6 income_tax black bold" id="income_tax"><div>INCOME TAX PAID <span>0.00</span></div></div>
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+							</div>
+							<div class="sal_component_container" id="SalaryDisplay"><div class="sal_component_container" role="table"><div class="col-lg-12 col-md-12 col-sm-12  col-xs-12 sal_component bg-grey" role="rowgroup"><div class="row" role="row"><h2 class="col-lg-6 col-md-6 col-sm-6 col-xs-6" role="columnheader" style="float: left; padding-top: 8px; font-size: 13px;" id="homeSalComponent">INDIA SALARY COMPONENT</h2><div class="col-lg-6 col-md-6 col-sm-6 col-xs-6 right"><div role="columnheader">AMOUNT</div></div></div></div><div class="col-lg-12 col-md-12 col-sm-12  col-xs-12 sal_component_table" id="sal_component"><div class="salaryPad flex-between" role="row"><div role="cell">BASIC SALARY</div> <span role="cell">6,634.00</span></div><div class="salaryPad flex-between" role="row"><div role="cell">HOUSE RENT ALLOWANCE</div> <span role="cell">3,317.00</span></div><div class="salaryPad flex-between" role="row"><div role="cell">WIPRO BENEFITS PLAN</div> <span role="cell">3,821.00</span></div><div class="salaryPad flex-between" role="row"><div role="cell">BONUS</div> <span role="cell">1,400.00</span></div><div class="salaryPad flex-between" role="row"><div role="cell">PROVIDENT FUND</div> <span role="cell">1,255.00</span></div><div class="salaryPad flex-between" role="row"><div role="cell">GRATUITY</div> <span role="cell">320.00</span></div><div class="salaryPad flex-between" role="row"><div role="cell">ESI</div> <span role="cell">475.00</span></div><div class="pad-top-10"></div><hr class=""><div class="total salaryPad flex-between" role="row"> <div role="cell">MONTHLY GROSS </div> <span role="cell">17,222.00</span></div></div></div></div>
+							<div>&nbsp;</div>
+							<div>&nbsp;</div>
+
+							<div id="output"></div>
+							<div id="SSEmailoutput"></div>
+							<div id="SSEmailoverlay" class="ssweb_dialog_overlay"></div>
+						</div>
+						<div id="divDownloadArea" class="" style="display: block;">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-10 pad-bottom-10 head_detail" id="NoteInfo"><b><i><u>Note:</u></i></b>If employee wants the scanned copy, then employee can click on scanned link and download the letter.</div>
+							
+								<!-- 	 commented by suresh
+							<div style="text-align: right; margin-right: 20px;"
+								class="new_right">
+								<input type="button" class="btnclass" id="btnScan" data-id="pdf"
+									value="Scanned Copy" onclick="getScannedCopy()" />
+									&nbsp;&nbsp;&nbsp; <input type="button" class="btnclass"
+									id="btnShowModal" value="Original Copy"
+									onclick="getOriginalPdf()" />
+							</div> -->
+							
+							<!-- added by suresh for scanned pdf yearly -->
+                            <div style="text-align: right; margin-right: 20px;" class="new_right">
+                                <input type="button" class="btnclass" id="btnScan" data-id="pdf" value="Scanned Copy - Monthly" onclick="getScannedCopy()" style="width: 181px;"> <!-- //sssnnn -->
+                                &nbsp;&nbsp;&nbsp;
+                                <input type="button" class="btnclass" id="btnScan" data-id="pdf" value="Scanned Copy - Yearly" onclick="getScannedCopyYearly()" style="width: 181px;"><!-- //sssnnn -->
+                               
+                               <!-- commented original copy by suresh -->
+                               <!--  &nbsp;&nbsp;&nbsp;  
+                                 <input type="button" class="btnclass" id="btnShowModal" value="Original Copy" onclick="getOriginalPdf()" />  -->
+                            </div>
+
+
+							<div id="overlay" class="web_dialog_overlay" style="display: none;"></div>
+							<div id="dialog" class="web_dialog" style="display: none;">
+								<table style="width: 100%; border: 0px;" cellpadding="0" cellspacing="0">
+									<tbody>
+										<tr class="modal-content">
+											<td class="web_dialog_title" style="color: #fff; padding-left: 20px;">Salary Stack</td>
+											<td class="web_dialog_title align_right">
+												<button type="button" class="btnClosebutton" title="Close" data-dismiss="modal" onclick="HideDialog()">X</button>
+											</td>
+										</tr>
+										<tr>
+											<td colspan="2" style="padding-left: 15px;"><b>Print
+													Certificate- Original </b></td>
+										</tr>
+										<tr>
+											<td><b>Please verify below courier address where the
+													hard copy of the letter will be dispatched, before you
+													submit.</b></td>
+										</tr>
+										<tr>
+											<td colspan="2" style="padding-left: 15px;">
+												<table width="100%">
+													<tbody>
+														<tr>
+															<td width="40%">Employee No :</td>
+															<td id="lblEmpNo">00130303</td>
+														</tr>
+														<tr>
+															<td>Employee Name :</td>
+															<td id="lblEmpName">Praveen Kumar Soni</td>
+														</tr>
+														<tr>
+															<td>Address Line1 :<span style="color: red">*</span>
+															</td>
+															<td><input type="text" id="txtLocationAddress1" value="" onchange="AddressLine1Validation()" aria-label="Address Line1" aria-required="false" required=""> <label id="lblAL1ErrorMsg" style="color: red; font-size: 9px; margin-bottom: 0px;"></label>
+															</td>
+														</tr>
+														<tr>
+															<td>Address Line2 :</td>
+															<td><input type="text" id="txtLocationAddress2" value="" aria-label=" Address Line2"></td>
+														</tr>
+														<tr>
+															<td>Contact Number :<span style="color: red">*</span>
+															</td>
+															<td><input type="text" id="txtContactNo" value="" onchange="ContactValidation()" aria-label="Contact Number" aria-required="false" required=""> <label id="lblCNErrMsg" style="color: red; font-size: 9px;"></label></td>
+														</tr>
+													</tbody>
+												</table>
+											</td>
+										</tr>
+									</tbody>
+								</table>
+								<div class="popBtnStyle">
+									<button type="button" id="Button1" class="btnclass btn_right" onclick="SalaryStackOriginal()">Submit</button>
+									<input type="hidden" id="hdnRequestNo" value=""> <input type="hidden" id="hdnProcessingEmailID" value="NA">&nbsp;&nbsp;&nbsp;&nbsp;
+								</div>
+							</div>
+							<div>&nbsp;</div>
+							<div>&nbsp;</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 head_detail">
+								<p>
+									Note : If unable to download(*.PDF) please raise a helpline
+									call for IMG, to reset your browser settings. <br> "Internet
+									Options &gt; Security &gt; Custom Level &gt; Downloads" and select
+									enable for all the options.
+								</p>
+							</div>
+						</div>
+					</div>
+					
+				
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page wbp" style="display: none;">
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  pz" id="Wbp_Detail" style="overflow: auto; max-height: 620px;"> <!-- modified bu suresh on 10th July 24 for wbp UI issue -->
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-10">
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 body">
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 declaration_details" role="heading" aria-level="2">  <!--added by vankudoth 12Dec23 accessibility bug fix-->  
+								
+									<span class="bold">DECLARATION DETAILS</span> <!--added by vankudoth10nov23 accessbility bug fix-->
+									</div>
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-10">
+								</div>
+								<table data-role="none" class="annual_table" id="Dec_tab" role="presentation">
+									<!--vaishali 23.nov.16-->
+								</table>
+							</div>
+							<div id="divWbp"></div>
+						</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page medical" style="display: none;">
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  section1 pz" id="medical">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt">MEDICAL</h1>
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" id="medicalFamilyDiv"></div>
+						</div>
+
+						<div id="divErrMsg"></div>
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  pad-top-15">
+						</div>
+
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  pad-top-15">
+						</div>
+						<div class="section2" id="Med_Insurance">
+
+
+							<div class="col-lg-12 col-md-12 col-sm-12">
+							<div class="cumulative" role="heading" aria-level="2">  <!--added by vankudoth 11Dec23 accessbility  bug fix-->
+									 <div>CATEGORY</div>
+								</div>
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12  col-xs-12 pad-top-15"></div>
+						</div>
+						<br>
+						<div id="divMedical"></div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page loan" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt abs">LOAN</h1>
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 inner_loan"></div>
+							<div class="col-lg-12 col-md-12 col-sm-12 pad-top-15"></div>
+							<div id="divLoanMsg"></div>
+							<div class="col-lg-12 col-md-12 col-sm-12 inner_loan" id="divStLoan">
+								<div>
+									<div class="col-lg-6 col-md-6 col-sm-6 padding_box padding_box1" id="LoanAmt"></div>
+									<div class="col-lg-6 col-md-6 col-sm-6 padding_box padding_box2" id="VehicleLoan"></div>
+								</div>
+							</div>
+							<div id="divLaon" style="display: none;"></div>
+						</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page NODATA" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<div class="logo_txt abs">NO DATA</div>
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 pad-top-15"></div>
+							<div class="col-lg-12 col-md-12 col-sm-12 inner_loan"></div>
+							<div class="col-lg-12 col-md-12 col-sm-12 pad-top-15"></div>
+							<div id="div1"></div>
+							<div class="col-lg-12 col-md-12 col-sm-12 inner_loan" id="div2">
+								<div>
+									<div class="col-lg-6 col-md-6 col-sm-6 padding_box padding_box1" id="Div3"></div>
+									<div class="col-lg-6 col-md-6 col-sm-6 padding_box padding_box2" id="Div4"></div>
+								</div>
+							</div>
+							<div id="divNODATA">You have not met the eligibility
+								criteria.</div>
+						</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page provident_fund" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt" id="pfHeader">PROVIDENT FUND</h1>
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+							</div>
+							<div id="divPfdet"></div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 inner_wbp" id="pfComplete" role="table" aria-describedby="pfHeader">
+								<div class="col-lg-12 col-md-12 col-sm-12  col-xs-12 component" role="rowgroup">
+									<div role="row">
+										<div class="col-lg-3 col-md-3 col-sm-3 col-xs-3 " role="columnheader">
+											<div>DETAILS</div>
+										</div>
+										<div class="col-lg-3 col-md-3 col-sm-3 col-xs-3 sal_component_txt abs" role="columnheader">EMPLOYEES CONT(PF)</div>
+										<div class="col-lg-2 col-md-2 col-sm-2 col-xs-2" role="columnheader">EMPLOYEES CONT(VPF)</div>
+										<div class="col-lg-2 col-md-2 col-sm-2 col-xs-2" role="columnheader">EMPLOYERS CONT(PF)</div>
+										<div class="col-lg-2 col-md-2 col-sm-2 col-xs-2" role="columnheader">TOTAL</div>
+									</div>
+								</div>
+								<div class="col-xs-12 pad-left-15 pad-right-15 bg-white no-pad" id="Pf" role="rowgroup"></div>
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-10 bg-white">
+								</div>
+							</div>
+							<div id="divPf"></div>
+						</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page pension" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt">SUPERANNUATION</h1>
+							</div>
+							<div id="divMessage"></div>
+							<div class="component_container" id="Pension">
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+								</div>
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+									<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 component">
+										<div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+											PARTICULARS</div>
+										<div class="col-lg-6 col-md-6 col-sm-6 col-xs-6 sal_component_txt abs  pad-right-20">
+											<div class="">DETAILS</div>
+										</div>
+									</div>
+								</div>
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12">
+									<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 bg-white">
+										<div class="padding">
+											<form action="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html" method="post">
+												<fieldset>
+													<div class="controls row-fluid"></div>
+												</fieldset>
+											</form>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div id="divNote"></div>
+						</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page survivor" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt">SURVIVOR BENEFIT</h1>
+
+							</div>
+							<div id="surv_fail"></div>
+							<div id="surv_success">
+								<div id="divSbp"></div>
+								<div class="component_container" id="divSbbp">
+									<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+									</div>
+									<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 head_detail">
+										<div>
+											<span class="bold">Survivor benefit plans</span> Payable
+											calculated will be propotionate to the number of months the
+											policy will be effective
+										</div>
+									</div>
+									<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15" role="table">
+										<div class="col-xs-12" role="rowgroup">
+										<div class="col-xs-12 no-pad component" role="row">
+											<div class="col-lg-6 col-md-6 col-sm-6 col-xs-6" role="columnheader">
+												BENEFIT</div>
+											<div class="col-lg-6 col-md-6 col-sm-6 col-xs-6 text-right" role="columnheader">
+												AMOUNT</div>
+										</div>
+
+										<div class="col-xs-12 no-pad" id="srvBenefit"></div>
+										
+									</div> <!--added by vankudoth11Dec23 accessbility bugfix -->
+									</div>
+									<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15" role="table">
+									<div class="col-xs-12" role="rowgroup">
+										<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 component" role="row">
+											<div class="col-lg-6 col-md-6 col-sm-6 col-xs-6" role="columnheader">
+												PENSION PAYABLE PER MONTH</div>
+										</div>
+										<div class="col-xs-12 no-pad" id="SBP"></div>
+									</div> <!--added by vankudoth 11Dec23 accessbility bugfix -->
+																	</div>
+								</div>
+								<div id="divSurv"></div>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  page f_e" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt">FURNITURE AND EQUIPMENT</h1>
+							</div>
+							<div id="divFEqup"></div>
+							<div class="component_container" id="divFE">
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+								</div>
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+								</div>
+								<div class=" rc">
+									<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 inner_wbp">
+										<div class="component_container">
+											<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 bg-white no-pad">
+												<div class="controls row-fluid" id="divfurn"></div>
+											</div>
+										</div>
+									</div>
+								</div>
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+								</div>
+								<div id="divFurniture"></div>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 page salary_history" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt">SALARY HISTORY</h1>
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15" id="divSalaryhistory"></div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12" id="divSalaryhistorydetails">
+								<table data-role="none" class="annual_table">
+									<thead class="text-uppercase">
+										<tr>
+											<th>Start Date</th>
+											<th>End Date</th>
+											<th>CTC/Month</th>
+											<th>CTC per annum</th>
+											<th>Currency</th>
+											<th>Reason For Hike</th>
+											<th>%Hike</th>
+											<th>Band</th>
+										</tr>
+									</thead>
+									<tbody id="SalHistory">
+									</tbody>
+								</table>
+							</div>
+						</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 gra graduity page" id="Eligibility" style="display: none;"></div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  page death_disability_benefits" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt abs">LIFE &amp; ACCIDENTAL INSURANCE</h1>
+							</div>
+							<!-- <div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-10"> -->
+						</div>
+						<div class="col-lg-12 col-md-12 col-sm-12 inner_death_disability_benefits pad-top-10" id="benefitsHeader">
+							<div class="cumulative" role="heading" aria-level="2">  <!--added by vankudothoct1023-->
+								<div>BENEFITS</div>
+							</div>
+						</div>
+						<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-5">
+						</div>
+						<div id="divDeathDis"></div>
+						<div class="col-lg-12 col-md-12 col-sm-12 inner_death_disability_benefits" id="divDdb">
+							<div>
+								<div class="col-lg-6 col-md-6 col-sm-6 padding_box padding_box1">
+									<div class="col-lg-12 col-md-12 col-sm-12 box box1" id="groupAcc"></div>
+								</div>
+								<div class="col-lg-6 col-md-6 col-sm-6 padding_box padding_box2">
+									<div class="col-lg-12 col-md-12 col-sm-12 box box1" id="GrpAccident"></div>
+								</div>
+							</div>
+						</div>
+						<div id="divDeath"></div>
+					</div>
+					<!-- </div> deleted-->
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  page move_car" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt">MOVE(CAR)</h1>
+							</div>
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+							</div>
+							<div id="divMove"></div>
+							<div class=" rc" id="divMvCar">
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 inner_wbp">
+									<div class="component_container">
+										<div class="padding">
+											<form action="https://wscloudapp2.wipro.com/FinstatUI/myFinstat.html" method="post">
+												<fieldset>
+													<div class="controls row-fluid" id="MovCars"></div>
+												</fieldset>
+											</form>
+										</div>
+									</div>
+								</div>
+							</div>
+							<div id="divCar"></div>
+						</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  page leave_encash" style="display: block;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+								<h1 class="logo_txt">LEAVE ENCASHMENT</h1>
+							</div>
+							<div id="divLeaveMsg"></div>
+							<div class="component_container" role="table" id="divLeaveCont">
+
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-15">
+								</div>
+								<div class="col-xs-12 no-pad" role="rowgroup">
+									<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 component" role="row">
+										<div class="col-lg-6 col-md-6 col-sm-6 col-xs-6" role="columnheader">
+											COMPONENTS ELIGIBLE FOR LEAVE ENCASHMENT</div>
+										<div class="col-lg-6 col-md-6 col-sm-6 col-xs-6">
+											<div class="text-right float-right-important" role="columnheader">AMOUNT
+												ELIGIBLE</div>
+										</div> <!-- added by vankudoth13nov23 accessbility bugfix -->
+									</div>
+								</div>
+								<div class="col-xs-12 no-pad" id="divLeave"><div class="col-xs-12 no-pad bottomLine" role="row"><div class="col-xs-6 " role="cell"><label class="control-label">No. of days available for Leave Encashment</label></div><div class="col-xs-6" role="cell">4.90</div></div><div class="col-xs-12 no-pad bottomLine" role="row"><div class="col-xs-6 " role="cell"><label class="control-label">Basic</label></div><div class="col-xs-6" role="cell">6,634.00</div></div><div class="col-xs-12 no-pad bottomLine" role="row"><div class="col-xs-6 " role="cell"><label class="control-label">90% of WBP</label></div><div class="col-xs-6" role="cell">3,438.90</div></div><div class="col-xs-12 no-pad bottomLine" role="row"><div class="col-xs-6" role="cell"><label class="control-label">Gross Salary</label></div><div class="col-xs-6" role="cell">10,072.90</div></div><div class="col-xs-12 no-pad bottomLine" role="row"><div class="col-xs-6" role="cell"><label class="control-label">Total leave encashment</label></div><div class="col-xs-6" role="cell">1,645.24</div></div></div>  <!--  //added by vankudoth13nov23 accessbility bugfix -->
+						
+							<div id="divLeaveNote"><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 font-12">* Gross salary calculation for Band B3 and below: BASIC + COMMUTATION ALLOWANCE + 90% of WBP.</div><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 font-12">* Gross salary calculation for Band C1 and above: BASIC + 40% of WBP.</div><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 font-12">* Leave Encashment formula: (Gross Salary/30) X Number of Leaves.</div><div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 font-12"><span style="padding:2px;"><br>For more queries, please go to Leave details @<a href="https://lb1prodsg.wipro.com/timeTracking" onclick="ReadCookie(3)" target="_blank"> My Time &gt; Leave &gt; Leave Details </a><span></span></span></div></div>
+								</div> <!--added by vankudoth 11Dec23 accessbility bugfix -->
+					</div>
+					</div>
+					<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  page PDF" style="display: none;">
+						<div class="container-fluid">
+							<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12  section1 pz" id="pdfreport">
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 title_bar">
+									<h1 class="logo_txt">FULL FINANCIAL STACK REPORT</h1>
+								</div>
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-5">
+								</div>
+								<div class="col-lg-12 col-md-12 col-sm-12 col-xs-12 font-14 pad-top-5">Application
+									is getting developed</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+	
+	<div class="col3 main_container_right" role="contentinfo">
+		<div class="container-fluid padding">
+			<div class="col-lg-12 col-md-12 col-sm-12 row rc">
+				<span class="rgt_top_img"></span>
+				<h2 class="logo_txt abs aboutPaddng">ABOUT THE APP</h2>
+			</div>
+			<div class="row rc">
+				<div class="col-lg-12 text text-justify">This app gives you an
+					overall view of your financial status in Wipro. Here you will find
+					details of your earnings, deductions, eligibility, and utilization
+					of the various monthly and annual financial components. So, if you
+					want to get a quick view of your salary stack, IT paid, WBP and
+					medical benefits utilized versus the balance, internal loans if
+					any, this is the application, which will tell you all.</div>
+				<!--You can also take a print out of your consolidated financial statement with just a click.-->
+			</div>
+			<div class=" rc  col-lg-12 col-md-12 col-sm-12 col-xs-12 pad-top-10">
+			</div>
+			<!-- <a class=" rc top col-lg-12 col-md-12 col-sm-12 col-xs-12 sec2">
+				<div class="img img2"></div> <span class="texta" id="feedbackLink">
+					<b>Click here to give Feedback</b>
+			</span>
+			</a> --> <!--Commented by sriram on July2024 -->
+		</div>
+	</div>
+	
+	<div class="popup_block"></div>
+	<div class="attn_popup sucess_pop" tabindex="0" role="alert">  <!--added by vankudoth10nov23 accessbility bug fix-->
+		<div class="attn_pop_top">
+			<span class="attn_pop_top_lft_txt" aria-level="2" role="heading">Message</span> 
+			<span class="attn_pop_top_close" role="button" aria-label="close" tabindex="0"></span>  <!--added by vankudoth 14Dec23 accessbility bug fix-->
+	</div>
+		<div class="attn_pop_middle">
+			<p id="successTxtId"></p>
+		</div>
+		<div class="attn_pop_btn">
+			<button class="btn_img success_ok" title="Ok">OK</button>
+		</div>
+	</div>
+	
+	<div id="feedbackDiv">
+		<form name="captureFormId" action="https://wscloudapp2.wipro.com/Feedback/FeedbackService" method="POST" id="captureFormId">
+			<input type="hidden" id="image" name="image"> <input type="hidden" id="CMD" name="CMD"> <input type="hidden" id="appURL" name="appURL"> <input type="hidden" id="funcName" name="funcName">
+			<input type="hidden" id="servType" name="servType"> <input type="hidden" id="appId" name="appId"> <input type="hidden" id="SSO2" name="SSO2">
+		</form>
+	</div>
+	<div id="SSEmaildialog" class="ssweb_dialog">
+		<table style="width: 100%; border: 0px;" cellpadding="0" cellspacing="0">
+			<tbody><tr class="modal-content">
+				<td class="ssweb_dialog_title" style="color: #fff; padding-left: 20px;">ALERT</td>
+				<td class="ssweb_dialog_title align_right">
+					<button type="button" title="Close" class="btnClosebutton" data-dismiss="modal" onclick="SSEMailStatusHideDialog()">
+						X</button>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="2" style="padding: 20px 25px 20px 20px; vertical-align: middle;">
+					<div id="SalStackEmailMsg"></div>
+				</td>
+			</tr>
+			<tr>
+				<td colspan="2" style="text-align: right; padding-right: 20px;">
+					<button type="button" id="btnSSEmailSubmit" class="btnclass okBut" onclick="SSEMailStatusHideDialog()" width="30px">OK</button>
+
+				</td>
+			</tr>
+		</tbody></table>
+	</div>
+	
+	<!--session expiry popup -->
+<div class="modal123" id="session-expiry" tabindex="-1" role="alert" style="display: none;" aria-labelledby="confirm-titleONS">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<button type="button" class="close" tabindex="0" onclick="closeAlertsession();"><span aria-hidden="true">×</span><span class="sr-only">Close</span></button>
+<h4 class="modal-title" id="confirm-titleONS">CONFIRM</h4>
+</div>
+<div class="modal-body">
+<div class="alert alert-error">
+<p id="alert-datax">Do you want to continue the session!</p>
+<p id="alert-data">Do you want to continue the session?</p>
+</div>
+</div>
+<div class="modal-footer">
+<button type="button" tabindex="0" class="btn btn-default" style="color: white; background-color: #000;" onclick="extendSession();">YES</button>
+<button type="button" tabindex="0" class="btn btn-default" onclick="notExtendSession();">NO</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+$(document).ready(function(){                                               
+                        $("#Li1").attr("aria-label","salary  1of11")                 
+                        $("#Li2").attr("aria-label","SALARY HISTORY  2of11")         
+                        $("#Li3").attr("aria-label","WBP  3of11")                    
+                        $("#Li4").attr("aria-label","LOAN  4of11")                  
+                        $("#Li5").attr("aria-label","FURNITURE & EQUIPMENT  5of11")
+                        $("#Li7").attr("aria-label","LEAVE ENCASHMENT  6of11")    
+                        $("#Li9").attr("aria-label","GRATUITY  7of11")            
+                        $("#Li12").attr("aria-label","salary  8of11")            
+                        $("#Li13").attr("aria-label","salary  9of11")            
+                        $("#Li14").attr("aria-label","salary  10of11")         
+                        $("#Li15").attr("aria-label","salary  11of11")         
+                        $("#Li1").attr("aria-selected","false");                     
+                        $("#Li2").attr("aria-selected","false");                     
+                        $("#Li3").attr("aria-selected","false");                     
+                        $("#Li4").attr("aria-selected","false");                     
+                        $("#Li5").attr("aria-selected","false");                     
+                        $("#Li6").attr("aria-selected","false");                    
+                        $("#Li7").attr("aria-selected","false");                    
+                        $("#Li8").attr("aria-selected","false");                    
+                        $("#Li9").attr("aria-selected","false")                     
+                        $("#Li11").attr("aria-selected","false");                  
+                        $("#Li12").attr("aria-selected","false");                  
+                        $("#Li13").attr("aria-selected","false");                  
+                        $("#Li14").attr("aria-selected","false");                  
+                        $("#Li15").attr("aria-selected","false");                 
+                        $("#Li16").attr("aria-selected","false");                
+                        $(".other_li").attr("aria-selected","true"); }) 
+     </script>  
+
+
+</body></html>

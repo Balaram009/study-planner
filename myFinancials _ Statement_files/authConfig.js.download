@@ -1,0 +1,113 @@
+//added by mohan on 10Mar2023 for SelfAuthentication implementation
+//var appContextPath = "https://gcpas-p-pyrllap.wipro.com/FinstatUI-QTM";//https://gcpas-p-pyrllap.wipro.com/FinstatUI-QTM
+//var appContextPathBE ="https://gcpas-p-pyrllap.wipro.com/FinstatRESTData";//https://gcpas-p-pyrllap.wipro.com/FinstatRESTData
+var appContextPath = "https://wscloudapp2.wipro.com/FinstatUI";
+var appContextPathBE ="https://wscloudapp2.wipro.com/FinstatRESTData";
+
+/*var app_config = {
+	//appClientId : "4a219705-afdf-4d04-8f13-56a9f65fb79c",
+	appClientId : "cf73f1d3-1d35-4303-be62-910b73e9b25c",
+	appTenantId : "258ac4e4-146a-411e-9dc8-79a9e12fd6da",
+	//fioriApiUrl : "https://vhwprws2cs.sap.wipro.com:44300/sap/bc/ui5_ui5/sap/zcookie_v1/index.html?sap-client=100&redirect_uri=APPLANDINGPAGE&userId=ADIDSTR&enablesecurevault=yes",
+	fioriApiUrl : "https://fioriuat.wipro.com/sap/bc/ui5_ui5/sap/zcookie_v1/index.html?sap-client=100&redirect_uri=APPLANDINGPAGE&userId=ADIDSTR&enablesecurevault=yes",
+	appRedirectUrl : appContextPath+"/default.html",
+	appLandingUrl : appContextPath+"/myFinstat.html",
+	sosOutagePage : appContextPath+"/SOSOutage.html",
+	sosMaintenancePage : appContextPath+"/SOSMaintenance.html",
+	logOutPage : "https://thedotqa.wipro.com",
+	logOutServlet : appContextPathBE+"/logout",
+	graphApiUrl : appContextPathBE+"/finjaxrs/finResource/graphCall",
+	sapTokenApiUrl : appContextPathBE+"/finjaxrs/finResource/getSapToken",
+	sapExtendApiUrl : appContextPathBE+"/finjaxrs/finResource/extendSapToken",
+	sampleSOSCallApi : appContextPathBE+"/finjaxrs/finResource/soscall",
+	appTokenUrl : appContextPathBE+"/finjaxrs/finResource/getAppToken",
+	sessTimout : 180000, //10*60*1000(10 min)
+	callTimeOutBefore : 60000  //1*60*1000((timeout-1min))
+};*/
+
+var app_config = {
+	appClientId : "20e9dc89-b04e-404c-bd58-dd0910f06dd0",
+	appTenantId : "258ac4e4-146a-411e-9dc8-79a9e12fd6da",
+	fioriApiUrl : "https://fioriprd.wipro.com/sap/bc/ui5_ui5/sap/zcookie_v1/index.html?sap-client=100&redirect_uri=APPLANDINGPAGE&userId=ADIDSTR&enablesecurevault=yes",
+	appRedirectUrl : appContextPath+"/default.html",
+	appLandingUrl : appContextPath+"/myFinstat.html",
+	sosOutagePage : appContextPath+"/SOSOutage.html",
+	sosMaintenancePage : appContextPath+"/SOSMaintenance.html",
+	logOutPage : "https://thedot.wipro.com",
+	logOutServlet : appContextPathBE+"/logout",
+	graphApiUrl : appContextPathBE+"/finjaxrs/finResource/graphCall",
+	sapTokenApiUrl : appContextPathBE+"/finjaxrs/finResource/getSapToken",
+	sapExtendApiUrl : appContextPathBE+"/finjaxrs/finResource/extendSapToken",
+	sampleSOSCallApi : appContextPathBE+"/finjaxrs/finResource/soscall",
+	appTokenUrl : appContextPathBE+"/finjaxrs/finResource/getAppToken",
+	sessTimout : "1800000", //10*60*1000(10 min)
+	callTimeOutBefore : "60000"  //1*60*1000((timeout-1min))
+};
+
+
+/**
+ * Configuration object to be passed to MSAL instance on creation. 
+ * For a full list of MSAL.js configuration parameters, visit:
+ * https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/configuration.md 
+ */
+const msalConfig = {
+	auth: {
+	        // 'Application (client) ID' of app registration in Azure portal - this value is a GUID
+	    	clientId: app_config.appClientId, //"cf73f1d3-1d35-4303-be62-910b73e9b25c",
+	        // Full directory URL, in the form of https://login.microsoftonline.com/<tenant-id>
+	        authority: "https://login.microsoftonline.com/"+ app_config.appTenantId, //258ac4e4-146a-411e-9dc8-79a9e12fd6da",
+	        // Full redirect URL, in form of http://localhost:3000
+	        redirectUri: app_config.appRedirectUrl//"https://gcpas-p-pyrllap.wipro.com/myWiproPayroll/index.html?declarations"
+	    },
+    cache: {
+        cacheLocation: "sessionStorage", // This configures where your cache will be stored
+        storeAuthStateInCookie: false, // Set this to "true" if you are having issues on IE11 or Edge
+    },
+    system: {	
+        loggerOptions: {	
+            loggerCallback: (level, message, containsPii) => {	
+                if (containsPii) {		
+                    return;		
+                }		
+                switch (level) {		
+                    case msal.LogLevel.Error:		
+                        console.error(message);		
+                        return;		
+                    case msal.LogLevel.Info:		
+                        console.info(message);		
+                        return;		
+                    case msal.LogLevel.Verbose:		
+                        console.debug(message);		
+                        return;		
+                    case msal.LogLevel.Warning:		
+                        console.warn(message);		
+                        return;
+                }	
+            }	
+        }
+    }
+};
+
+/**
+ * Scopes you add here will be prompted for user consent during sign-in.
+ * By default, MSAL.js will add OIDC scopes (openid, profile, email) to any login request.
+ * For more information about OIDC scopes, visit: 
+ * https://docs.microsoft.com/en-us/azure/active-directory/develop/v2-permissions-and-consent#openid-connect-scopes
+ */
+const loginRequest = {
+    scopes: ["User.Read"]
+};
+
+/**
+ * Add here the scopes to request when obtaining an access token for MS Graph API. For more information, see:
+ * https://github.com/AzureAD/microsoft-authentication-library-for-js/blob/dev/lib/msal-browser/docs/resources-and-scopes.md
+ */
+const tokenRequest = {
+    scopes: ["User.Read", "Graph.Read"],
+    forceRefresh: false // Set this to "true" to skip a cached token and go to the server to get a new token
+};
+
+/*const graphConfig = {
+	graphMeEndpoint: "https://graph.microsoft.com/v1.0/me",
+    graphMailEndpoint: "https://graph.microsoft.com/v1.0/users"
+};*/

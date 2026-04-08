@@ -1,0 +1,147 @@
+.trn td
+{
+	border-top: 0px !important; 
+}
+@font-face
+{
+	src:url(../fonts/segoeui.ttf);
+	font-family:seui;
+}
+.wbp
+{
+	background-color:#c0e5f8; 
+	
+}
+.wbp .title
+{
+	background-color:#00acec;
+	padding-top:10px;
+		font-family:seui;
+	color:#FFF;
+}
+.wbp .pz
+{
+	padding: 0px;
+}
+.wbp_cumulative{
+	padding:0px;
+}
+.wbp_cumulative .body{
+	padding:0px;
+}
+.wbp .cumulative {
+	padding: 10px 8px;
+}
+
+.wbp .wbp_cumulative .body > div {
+	padding:0px;
+}
+.wbp table tr td
+{
+	padding: 4px;
+}
+.wbp .wbp_box
+{
+background-color: #aae2f9;
+margin-left: 30px;
+font-family: seui;
+margin-top: 11px;
+margin-bottom: 12px;
+}
+.wbp .table {
+	margin-bottom:0px;
+}
+.wbp .table tr td{
+	border-top: 1px solid #C2B8B8;
+}
+
+..wbp .pz .body > div {
+padding: 0px;
+}
+
+.wbp .pz .body > div.lta_amount {
+padding: 8px 5%;
+}
+
+.wbp .pz .body > div.declaration_details {
+padding-top: 8px;
+padding-bottom: 8px;
+background-color: #e9e9e9;
+}
+
+.imgsec_1
+{
+position: relative;
+background-color: #FFCC66;
+width: 43%;
+display: inline;
+padding: 10px 0px;
+float: left;
+height: 40px;
+margin-top: 9px;
+margin-bottom: 9px;
+text-align:center;
+}
+.imgsec_2
+{
+	position: relative;
+background-color: #E3F0EF;
+width: 43%;
+display: inline;
+padding: 10px 0px;
+float: left;
+height: 40px;
+margin-top: 9px;
+margin-bottom: 9px;
+text-align:center;
+}
+.lta_amount
+{
+	background-color:#e9e9e9;
+}
+.wbp .tab_col
+{
+	background-color:#ffffff;
+		font-family:seui;
+}
+.norm
+{
+		color:#000;
+}
+.bold
+{
+		font-family:seui;
+		font-weight:bold;
+}
+.pl
+{
+		padding-left:15px;
+}
+
+.wbp table.annual_table {
+/*margin:10px;*/
+margin:0px;
+font-size:12px;
+}
+
+.wbp table.annual_table tr.even {
+background: #f1f1f1;
+}
+.wbp table.annual_table tr {
+background: #FFCC66;
+}
+.wbp table.annual_table td {
+/* edited by R.Ganesh */
+/*text-align:center;*/
+
+border-right: solid 1px #eff6fc;
+}
+.wbp table.annual_table th {
+text-align:center;
+
+border-right: solid 1px #eff6fc;
+}
+.wbp table.annual_table thead tr {
+background: #f1f1f1;
+}
+

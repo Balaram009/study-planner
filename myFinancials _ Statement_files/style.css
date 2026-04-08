@@ -1,0 +1,1539 @@
+@font-face
+{
+	font-family:sgoe_logo;
+	src:url(../fonts/seguisb.ttf);
+}
+body{
+	font-family:sgoe_logo;
+	font-size:13px;
+    background:rgb(162, 230, 252) !important;
+}
+.container-fluid {
+	padding:0;
+}
+.title_bar.main_container_header
+{
+	background-color:#61bdf0;	
+	height:40px;
+    z-index:100;
+} 
+.title_bar.main_container_header span{
+	font-size:17px;}
+.title_bar.main_container_header.main_container_header_finance
+{ 
+background: none repeat scroll 0 0 #faa727;
+}
+.container_middle_inner .title_bar
+{
+	background-color:#61bdf0;	
+	display:table;
+	height:35px;
+}
+.container_middle .container_middle_inner.container_middle_finance .title_bar{
+	 background: none repeat scroll 0 0 #fff;
+    border-bottom: 1px solid #ccc;}
+.container_middle_inner .title_bar div
+{
+	display:table-cell;
+	vertical-align:middle;
+}
+
+.font-14{
+	font-size:14px;
+}
+.no_data{
+	margin-bottom: 15px;
+    height: 50px;
+}
+
+.font-12{
+	font-size:12px;
+}
+.font-13{
+	font-size:12px;
+}.font-11{
+	font-size:12px;
+}
+
+.font-10{
+	font-size:10px;
+}
+
+.total{
+	font-weight:bold;
+	font-size:13px !important;
+}
+.pad-top-20{
+	padding-top:20px;
+}
+.pad-bottom-20{
+	padding-bottom:20px;
+}
+.pad-left-20{
+	padding-left:20px;
+}
+.pad-right-20{
+	padding-right:20px;
+}
+
+.pad-top-15{
+	padding-top:15px;
+}
+.pad-bottom-15{
+	padding-bottom:15px;
+}
+.pad-left-15{
+	padding-left:15px;
+}
+.pad-right-15{
+	padding-right:15px;
+}
+
+.pad-top-10{
+	padding-top:10px;
+}
+.pad-bottom-10{
+	padding-bottom:10px;
+}
+.pad-left-10{
+	padding-left:10px;
+}
+.pad-right-10{
+	padding-right:10px;
+}
+
+.pad-top-5{
+	padding-top:5px;
+}
+.pad-bottom-5{
+	padding-bottom:5px;
+}
+.pad-left-5{
+	padding-left:5px;
+}
+.pad-right-5{
+	padding-right:5px;
+}
+
+.bg-white{
+	background-color:white;
+}
+.logo_txt
+{
+	font-family:sgoe_logo;
+	font-size:14px;
+	color:white;
+}
+.main_container {
+	padding:0;
+/*------------16/11/2015---------------*/
+	/*overflow-x:hidden;*/
+/*-------------END---------------*/
+}
+/*-------------Sidebar Menu---------------*/
+ul{
+	padding:0;
+	list-style:none;
+}
+li{
+	padding:0;
+	list-style:none;
+}
+.sidebarmenu {
+	padding:0;
+    /*Added by pushpa on 03/09/2015*/
+	/* height:827px; */
+	/* modified by mohan on 07Jun2022 for UI bug fix */
+	/* height:100%; */
+	height:120%;
+	width:89px;
+	background-color:#393b48;
+	position: absolute;
+	top: 0px;
+	bottom: 0px;
+	padding-top: 40px;
+}
+.sidebarmenu1 {
+	padding:0;
+}
+.sidebarmenu1 li {
+	padding:0;
+	border-bottom-style: double;
+	border-bottom-color: #1c1c1c;
+	border-bottom-width: 2px;
+}
+.my_fin_stat {
+	padding:0;
+	height:20%;
+}
+/*Newly added*/
+.my_fin_Comp {
+	padding:0;
+	height:20%;
+}
+/*end*/
+.my_asset
+{
+	padding:0;
+	height:20%;
+}
+.my_fin_stat_img_rep{
+    margin: 19px 10px 21px 16px;
+	/*margin: 19px 10px 10px 16px;*/
+}
+.my_fin_stat_decl{
+   
+}
+.fin_rep_stt {
+    /*color: #b27541;*/
+    color: #E08F46;
+    font-size: 11px;
+    margin: 0 5px 18px 14px;
+    text-transform: uppercase;
+}
+.fin_rep_spn {
+ 
+     display: block !important;
+    margin-left: -11px;
+    margin-top: -4px;
+ 
+}
+.fin_decl_spn {
+    display: block !important;
+    margin-left: 3px;
+    margin-top: -4px;
+}
+
+.fin_loan_spn {
+    display: block !important;
+    /*margin-left: -1px;
+    margin-top: -4px;*/
+}
+
+.fin_loan_stt {
+    color: #e08f46;
+    font-size: 11px;
+    margin: -11px 5px 18px 14px;
+    text-transform: uppercase;
+
+}
+
+.fin_decl_Comp {
+     color: #e08f46;
+    font-size: 11px;      /*Changed the font sizw from 10 to 11 on 24.08.2015*/
+    
+    text-transform: uppercase;
+	 margin-top: -28px;
+	 text-align:center;
+}
+
+
+.fin_decl_stt {
+     color: #e08f46;
+    font-size: 11px;
+    margin: -11px 5px 18px 14px;
+    text-transform: uppercase;
+
+}
+/*.my_fin_stat_img, .my_asset_img, .my_fin_stat_decl,.my_fin_stat_rep {
+	padding: 26% 15%;
+width: 100%;
+}*/
+
+.my_fin_stat_img, .my_asset_img, .my_fin_stat_decl,.my_fin_stat_rep,.my_fin_loan_decl,.my_fin_Comp {
+	padding: 26% 15%;
+width: 100%;
+}
+
+.my_fin_stat:hover
+{
+	background-color:#242430;
+}
+
+
+/*Added newly */
+.my_fin_Comp:hover
+{
+	background-color:#242430;
+}
+/*end*/
+.my_asset:hover
+{
+	background-color:#242430;
+}
+.sidebarmenu_active {
+	background-color:#242430;
+}
+/*Sub level menu items */
+.sub_my_fin_stat {
+	padding:0;
+}
+
+.sub_sidebarmenu {
+	padding:0;
+	/* height:827px;  */
+	/* modified by mohan on 07Jun2022 for UI bug fix */
+	/* height:100%; */
+	height:120%;
+	width:205px;
+	background-color:#242430;
+	box-shadow: inset 20px 0px 32px -9px black;
+	position: absolute;
+	top: 0px;
+	bottom: 0px;
+	left: 89px;
+	padding-top: 44px;
+}
+.sub_sidebarmenu ul li {
+	    /*padding: 10px 10px;*/
+		  padding: 10px 6px;
+	height:33px;
+	background-color: #242430;
+	border-bottom-style: double;
+	border-bottom-color: #1c1c1c;
+	border-bottom-width: 1px;
+	text-align: left;
+	background-image:url(../images/arrow_off.png);
+	background-repeat:no-repeat;
+	background-position: 95% 50%;
+	box-shadow: inset 20px 0px 32px -9px black;
+}
+.sub_sidebarmenu ul li a {
+	padding:0;
+	background-repeat:no-repeat;
+	font-family:sgoe_logo;
+	color: #767877;
+	font-size:12px;
+}
+.sub_sidebarmenu ul li:hover > a {
+	text-decoration:none;
+	color: #fff;
+}
+.sub_sidebarmenu ul li:hover {
+	background-image:url(../images/arrow_on.png);
+	background-repeat:no-repeat;
+}
+.backgd-white{
+	background-color:white;
+}
+
+/*Sub level menu items */
+.sub_my_asset {
+	padding:0;
+}
+.sub_sidebarmenu1 {
+	padding:0;
+	height:665px;
+	width:205px;
+	background-color:#242430;
+	box-shadow: inset 20px 0px 32px -9px black;
+	
+}
+.sub_sidebarmenu1 ul li {
+	padding:11px 7px;
+	height:45px;
+	background-color: #242430;
+	border-bottom-style: double;
+	border-bottom-color: #1c1c1c;
+	border-bottom-width: 1px;
+	text-align: left;
+	background-image:url(../images/arrow_off.png);
+	background-repeat:no-repeat;
+	background-position: 95% 50%;
+	box-shadow: inset 20px 0px 32px -9px black;
+	padding-left:20px;
+	padding-top:6%;
+}
+.sub_sidebarmenu1 ul li a {
+	padding:0;
+	background-repeat:no-repeat;
+	font-family:sgoe_logo;
+	color: #767877;
+	font-size:12px;
+    
+}
+.sub_sidebarmenu1 ul li:hover > a {
+	text-decoration:none;
+	color: #fff;
+}
+.sub_sidebarmenu1 ul li:hover {
+	background-image:url(../images/arrow_on.png);
+	background-repeat:no-repeat;
+}
+/*------------------------------------------*/
+
+/*-----------------Content Middle----------------*/
+.container_middle {
+	position:relative;
+	margin-left: 290px;
+	margin-right: 290px;
+	      min-height: 728px;
+}
+.container_middle_inner{
+padding: 15px 15px;
+/* background-color: rgb(162, 230, 252); */
+display: -webkit-box;
+min-height:665px;
+display:inline-block;
+width:100%;
+}
+.main_container_body {
+	position:relative;
+	box-sizing: border-box; 	
+}
+
+.salary .logo_txt
+{
+	font-family:sgoe_logo;
+	font-size:14px;
+	color:black;
+}
+.cumulative {
+	position: relative;
+	padding:8px 12px;
+	display: inline-block;
+	background-color:#B2EBFC;
+	font-family:sgoe_logo;
+	color:black;
+}
+.wbp .cumulative {
+	margin-top: 10px;
+	
+}
+
+.medical {
+	padding:0px;
+}
+
+.salary .cumulative_table {
+	background-color:#ffffff;
+	position: relative;
+}
+.cumulative_table > div {
+	padding: 10px 4%;
+	font-family:sgoe_logo;
+	font-size:12px;
+	color:#43c3f2;
+	float:left;
+	border-right: 2px solid #e0e0e2;
+}
+.cumulative_table .income_tax{
+	background-color:#e8e8ea;
+	
+}
+.cumulative_table > div span{
+	color:#000;
+	float:left;
+	width:100%
+}
+.salary .sal_component {
+	position: relative;
+	min-height: 30px;
+	padding-bottom: 5px;
+}
+
+.sal_component div {
+	font-family:sgoe_logo;
+	font-size:13px;
+	color:#000;
+	top:5px;
+}
+.sal_component div div.right {
+	text-align:right;
+	padding-right:30px;
+}
+.salary .sal_component_table {
+	background-color:#ffffff;
+	
+}
+.sal_component_table div {
+	padding-top:10px;
+	font-family:seui;
+	font-size:13px;
+	color:#000;
+	padding-right:40px;
+}
+.sal_component_table span{
+	float: right;
+}
+.black{
+	color:black !important;
+}
+.bg-grey{
+	
+background-color: #EAEAEA;
+}
+.bg-lightBlue{
+	background-color: #FFCC66;
+}
+hr {
+	margin-top: 0px;
+	margin-bottom: 0px;
+	border-top: 1px solid #DDDDDD;
+}
+
+.wbp .logo_txt
+{
+	font-family:sgoe_logo;
+	font-size:14px;
+	color:white;
+}
+/*----------------------------------------------------*/
+
+/*---------------------Content Right------------------*/
+.col3 {
+padding: 20px;
+background-color: #E8E8E8;
+/* height: 660px; */
+width: 277px;
+position: absolute;
+top: 0px;
+bottom: 0px;
+}
+
+
+.col3  .top{ 
+   background: url("../images/btn_bg_normal_1.png") repeat scroll 0 0 rgba(0, 0, 0, 0);
+    border-radius: 5px;
+    float: left;
+    margin-bottom: 10px;
+    padding:4px 0px;
+    text-decoration: none;
+    width: 100%;
+	}
+.col3  .top:hover{
+	background:#000;
+}
+.col3 .img1{
+	
+	 background: url("../images/icon_vertual_normal.png") no-repeat scroll center center transparent;
+}
+
+.col3 .img2{
+	background: url("../images/icon_feedback_normal.png") no-repeat scroll center center transparent;
+	
+	
+}
+
+.col3 .img3{
+	 background: url("../images/note_normal.png") no-repeat scroll center center transparent;
+	
+}
+
+.col3 .img4{
+	
+	 background: url("../images/print_normal.png") no-repeat scroll center center transparent;
+}
+.sec1:hover .img1{
+	 background: url("../images/icon_vertual_select.png") no-repeat scroll center center transparent;
+	
+	
+}
+
+.sec2:hover .img2{
+	
+	background: url("../images/icon_feedback_select.png") no-repeat scroll center center transparent;
+	
+}
+
+.sec3:hover .img3{
+	
+	background: url("../images/note_hover.png") no-repeat scroll center center transparent;
+	
+}
+
+.sec4:hover .img4{
+	
+	background: url("../images/print_hover.png") no-repeat scroll center center transparent;
+	
+}
+
+.sec1:hover .texta b ,.sec2:hover .texta b, .sec3:hover .texta b,.sec4:hover .texta b{
+	color:white;
+	cursor:pointer;
+}
+.sec1:hover  b ,.sec2:hover  b, .sec3:hover  b,.sec4:hover  b{
+	color:white;
+	cursor:pointer;
+}
+.col3 .texta b{
+	
+	color: #afc3ce;
+float: left;
+font-size:13px;
+padding: 5px 0 5px 10px;
+text-transform: uppercase;
+}
+.col3 .rc .img {
+height: 24px;
+width: 24px;
+float: left;
+margin: 3px 5px;
+}
+.col3 .logo_txt 
+{
+	color: black;
+    float: left;
+	font-family:sgoe_logo;
+	font-size:14px;
+    padding: 10px;
+}
+.col3 .text{
+	font-size:11px;
+	padding-top: 10px;
+}
+.col3 > div div {
+	display: inline-block;
+}
+/*-------------------------------------------------------*/
+
+/*Shahabaz start*/
+/*column 2 starts here*/
+ /* Declared asset strat*/
+ .col2 .h4style {
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: 600; 
+  background-color: #B7E1F3;
+  height: 30px;
+ }
+ .col2 .img{
+  margin-left:265px;
+ }
+ .col2 .image {
+  width: 20px;
+  height: 20px;
+  background-image: url(../images/down_arrow2.png);
+  background-size: 14px 10px;
+  background-repeat: no-repeat;
+  margin-left: 528px;
+  margin-top: -10px;
+ }
+ .col2 .image:focus {
+  width: 20px;
+  height: 14px;
+  background-image: url(../images/up_arrow2.png);
+  background-size: 14px 10px;
+  background-repeat: no-repeat;
+  margin-left: 528px;
+  margin-top: -10px;
+ }
+ 
+/*Accordion style start*/
+
+.accordion_container 
+{
+ padding-right: 0px;
+ padding-left: 0px;
+ padding-top: 11px;
+}
+.accordion_body 
+{
+    background: white;
+}
+.accordion_body p
+{
+    padding: 5px;
+    margin: 0px;
+}
+.plusminus
+{
+    float:right;
+}
+.bottomLine
+{
+ border-bottom:solid 1px #F7F7F7;;
+ padding-bottom:2px; 
+}
+.sradio
+{
+ margin-left: -8px !important;
+} 
+.rlabel
+{
+ margin-left:1px !important;
+ margin-right:2px !important;
+}
+.line
+{
+ padding: 3% 4% 2% 4%; 
+}
+.accordion_container label 
+{
+ display: inline-block;
+ max-width: 100%;
+ margin-bottom: 4px;
+ margin-left: -4%;
+ font-weight: 400;
+ font-size: 12px;
+}
+.col2 .Accsection
+{
+ width:210% !important; 
+}
+.col2 .accordian
+{
+ background-color:#CCC; 
+}
+/*Accordion style end*/
+  
+ 
+
+.accDiv:focus img
+{ 
+ background-image:url(../images/up_arrow2.png);
+ margin-left:265px; 
+}
+.col2 .h4style:focus
+{
+ font-family: sans-serif;
+ font-size: 14px;
+ font-weight: 600;
+ background-color: #A9D9A8;
+ height: 30px;
+}
+.col2 .accDiv
+{
+ padding: 6px;
+ margin-left: 8px; 
+}
+.survivor .bottomLine label {
+    font-weight: 100;
+    font-family:seui;
+}
+.survivor .component {
+    background-color: #eaeaea;
+    min-height: 15px;
+    padding: 5px 0;
+    position: relative;
+}
+.leave_encash .component {
+    background-color: #eaeaea;
+    min-height: 15px;
+    padding: 5px 0;
+    position: relative;
+}
+.leave_encash .bottomLine label {
+    font-weight: 100;
+    font-family: seui;
+    
+}
+.leave_encash label.bold2{
+	font-family: seui;
+font-weight:none;
+    font-weight: bold;
+    }
+    .survivor .head_detail{
+	font-family: seui;
+}    
+.survivor .note_txt{ 
+	font-size: 12px;
+    padding: 5px;
+    }
+ 
+	.f_e .component {
+background-color: #eaeaea;
+min-height: 15px;
+padding: 5px 0;
+position: relative;
+}
+@media all and (max-width: 1200px)
+{
+	.col3 {
+	display:none;
+}
+.container_middle{
+	margin-right:inherit;
+}	
+}
+@media all and (max-width: 765px)
+{
+	.sub_sidebarmenu ul li, 	.sub_sidebarmenu1 ul li {
+padding: 10px 10px;
+padding-left:10px;
+}
+ 
+.but 
+{
+ margin-left: 65%;
+ padding: 2%;
+}
+.addasset .but 
+{
+ margin-left: 64%;
+ padding: 2%;
+}
+}
+
+/* Declared asset End*/
+ 
+/*coloumn 2 ends here*/
+
+/*column 3 starts here */
+.col3 .inputdiv
+{
+ margin-left:-13%; 
+}
+.col3 .input
+{
+ height: 37px;
+ width: 241px;
+ padding-left: 10px;
+ font-size: 11px;
+ font-weight: bold;
+}  
+/*column 3 Ends here */
+
+/*add Asset start */
+
+.addasset .select
+{
+ width: 88%;
+ height: 29px;
+ border: 1px solid #C8DAE7;
+ border-radius: 6px;
+}
+.addasset .assetDiv
+{
+ padding: 2% 1% 1% 3%;
+}
+.addasset .input
+{
+ width: 88%;
+ height: 29px;
+ border: 1px solid #C8DAE7;
+ border-radius: 6px;
+}
+.addasset .but 
+{
+ margin-left: 74.5%;
+ padding: 1%;
+}
+.addasset .buttonsub
+{
+ width: 76%;
+ border-radius: 6px;
+ background-color: black;
+ color: white;
+}
+.container_middle .container_middle_inner.container_middle_finance .cumulative{
+	background:#FC6;}
+.container_middle .container_middle_inner.container_middle_finance .cumulative_table > div{
+	color:#db8808;}
+.rgt_top_img {
+    background: url("../images/icon_about-app.png") no-repeat scroll 0 0 #faa727;
+    float: left;
+    height: 44px;
+    width: 44px;
+}
+.rgt_top_img_data {
+    background: url("../images/icon_about-app.png") no-repeat scroll 0 0 #61BDF0;
+    float: left;
+    height: 44px;
+    width: 44px;
+}
+.container_middle .container_middle_inner.container_middle_finance .title_bar div{
+	color:#000;
+}
+.container_middle .container_middle_inner.container_middle_finance .accordion_head{
+background:#FFCC66;
+}
+.left_main_finance .sub_sidebarmenu ul li:hover {
+	background-image:url(../images/arrow_on_fin.png);
+	background-repeat:no-repeat;
+}
+.prple_main {
+    padding-bottom: 10px;
+    padding-left: 6%;
+}
+.prple_main > span {
+    padding: 0 3%;
+    text-transform: uppercase;
+}
+.data_accr_main {
+    float: left;
+    padding: 10px 0;
+    width: 100%;
+}
+.data_accr_main > div {
+    float: left;
+    padding: 10px 20px;
+    width: 100%;
+}
+.data_accr_main > div > span {
+    float: left;
+    padding-top: 5px;
+    text-transform: uppercase;
+}
+.data_accr_main > div > input {
+    border: 1px solid #ccc;
+    float: left;
+    margin: 3px 10px 0;
+    width: 250px;
+}
+.data_accr_main > div > button {
+    width: 90px; text-transform: uppercase;
+}
+.data_accr_main > ul {
+    float: left;
+    padding: 10px;
+    width: 100%;
+}
+.data_accr_main > ul > li {
+    float: left;
+    padding: 0 10px;
+    width: 25%;
+}
+.data_accr_main > ul > li > span {
+    float: left;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    width: 100%;
+}
+.data_accr_main > ul > li > input {
+    border: 1px solid #ccc;
+    float: left;
+    width: 100%;
+}
+.modal-dialog {
+    margin: 30px auto;
+    width: 300px;
+}
+.modal-header {
+    border-bottom: 1px solid #e5e5e5;
+    min-height: 16.43px;
+    padding: 10px 10px 20px;
+    background-color: #C97B00;
+}
+.home_search_main {
+    background: none repeat scroll 0 0 #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    display: block;
+    float: left;
+    margin: 10px 2% 20px;
+    width: 96%;
+}
+.home_search_main input.home_search { border: medium none;
+    border-radius: 5px 0 0 5px;
+    float: left;
+    width: 88%;padding: 5px;
+   
+}
+.home_search_main span {
+	background: url("../images/search.png") no-repeat scroll center center #fff;
+    border-radius: 0 5px 5px 0;
+    float: right;
+    height: 30px;
+    width: 30px;
+}
+.popup_txt {
+    padding: 10px;margin-bottom: 10px;
+}
+.popup_txt h4{}
+.popup_txt span {
+    float: left;
+    padding-bottom: 10px;
+    width: 100%;
+}
+.popup_txt textarea {
+    border: 1px solid #ccc;
+    margin: 10px 0 0;
+    resize: none;
+    width: 100%;
+}
+.modal-footer button{
+	width:100px;}
+.office .office_inner {
+    padding: 20px 2%;
+}
+.office .office_inner > div {
+    padding: 10px 0;
+}
+.office .office_inner .input {
+    border: 1px solid #c8dae7;
+    border-radius: 6px;
+    height: 29px;
+    width: 88%;
+}
+.accordion_head div span.round_num {
+    background: none repeat scroll 0 0 #61bdf0;
+    border-radius: 20px;
+    line-height: 17px;
+    margin-left: 6px;
+    padding: 0 6px;
+}
+
+.salary_history table.annual_table {
+width:	100%;
+background-color:white;
+/* edited by R.Ganesh */
+  font-size: 13px;
+}
+
+.salary_history  table.annual_table thead {
+	background-color:#E9E9E9;
+	height:45px;
+	text-align:center;
+}
+.salary_history  table.annual_table tr.even {
+
+}
+.salary_history  table.annual_table tr {
+	height:45px;
+	}
+.salary_history  table.annual_table th {
+	text-align:center;
+	border: 1px solid #E5E5E5;
+	}
+
+.salary_history  table.annual_table td {
+	border: 1px solid #E5E5E5;
+
+	text-align:center;
+	}
+/*add Asset End*/
+
+/*Shahabaz End*/
+
+@media all and (max-width:992px) {
+.col3 {
+	display:none;
+}
+.container_middle{
+	margin-right:inherit;
+}
+/*data-table  responsive starts */
+   .salary_history table.annual_table {
+width:	100%;
+background-color:white;
+}
+
+.salary_history  table.annual_table tr.even {
+
+}
+.salary_history  table.annual_table tr {
+	height:inherit;
+	}
+.salary_history  table.annual_table td {
+text-align:center;
+padding:10px 0px;
+font-family:seui;
+border-right: 1px solid #E9E9E9;
+
+}
+ .salary_history  table.annual_table th {
+text-align:center;
+padding:10px 0px;
+border-right: 1px solid #D0D0D0;
+}
+
+.salary_history  table.annual_table thead {
+background-color:#EAEAEA;
+height:inherit;
+}
+.salary_history  table.annual_table thead tr {
+
+	
+	}
+/*
+	Label the data
+	*/
+	.salary_history  table.annual_table td:nth-of-type(1):before { content: "START DATE"; }
+	.salary_history  table.annual_table td:nth-of-type(2):before { content: "END DATE"; }
+	.salary_history  table.annual_table td:nth-of-type(3):before { content: "CTC/MONTH"; }
+	.salary_history  table.annual_table td:nth-of-type(4):before { content: "CTC IN LPA"; }
+	.salary_history  table.annual_table td:nth-of-type(5):before { content: "CURRENCY"; }
+	.salary_history  table.annual_table td:nth-of-type(6):before { content: "REASON FOR HIKE"; }
+	.salary_history  table.annual_table td:nth-of-type(7):before { content: "%HIKE"; }
+	.salary_history  table.annual_table td:nth-of-type(8):before { content: "BAND"; }
+	
+	
+	
+/* Force table to not be like tables anymore */
+	table.annual_table ,.annual_table  thead,.annual_table  tbody,.annual_table  th,.annual_table  td,.annual_table  tr { 
+		display: block; 
+	}
+	.annual_table{
+	margin:0px !important;
+	margin-top:35px !important;
+	width:100%;
+	margin-left:2%;
+	margin-right:2%;
+	align:center;
+	}
+	/* Hide table headers (but not display: none;, for accessibility) */
+	.annual_table thead tr { 
+		position: absolute;
+		top: -9999px;
+		left: -9999px;
+	}
+	
+	.annual_table tr { border: 1px solid #ccc; }
+	
+	.annual_table td { 
+		/* Behave  like a "row" */
+		border: none;
+		border-bottom: 1px solid #eee; 
+		position: relative;
+		padding-left: 50%;
+		text-align: right !important;
+		padding-right:10px !important; 
+	}
+	
+	.annual_table td:before { 
+		/* Now like a table header */
+		position: absolute;
+		/* Top/left values mimic padding */
+		top: 6px;
+		left: 6px;
+		width: 45%; 
+		padding-right: 10px !important; 
+		padding-left:10px;
+		white-space: nowrap;
+		text-align: left;
+	}
+	
+	/*
+	Label the data
+	*/
+	.annual_table td:nth-of-type(1):before { content: "Month"; }
+	.annual_table td:nth-of-type(2):before { content: "Monthly Eligibility"; }
+	.annual_table td:nth-of-type(3):before { content: "Co. Lease"; }
+	.annual_table td:nth-of-type(4):before { content: "GA"; }
+	.annual_table td:nth-of-type(5):before { content: "Tel / Mob Reimb"; }
+	.annual_table td:nth-of-type(6):before { content: "Hostel Fee"; }
+	.annual_table td:nth-of-type(7):before { content: "LTA"; }
+	.annual_table td:nth-of-type(8):before { content: "Addl HRA"; }
+	.annual_table td:nth-of-type(9):before { content: "Sodexho"; }
+	.annual_table td:nth-of-type(10):before { content: "Tuition / School Fee"; }
+	.annual_table td:nth-of-type(11):before { content: "NPS"; }
+	.annual_table td:nth-of-type(12):before { content: "Total"; }
+	.annual_table td:nth-of-type(13):before { content: "Balance"; }
+	
+}
+
+/*data-table  responsive ends  */
+
+
+
+@media all and (max-width: 500px) {
+.col3 {
+	display:none;
+}
+.gra {
+    width: 100%;
+}
+}
+/* Loader CSS */
+.loader_block{
+       position:fixed;
+       left:0;
+       top:0;
+       width:100%;
+       height:100%;
+       background:#000;
+       display:none;
+       opacity:0.7;
+       -moz-opacity: 0.70;
+       -khtml-opacity: 0.70;
+       opacity: 0.70;
+       -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=70);
+       filter: progid:DXImageTransform.Microsoft.Alpha(opacity=70);
+       filter:alpha(opacity=70);
+       z-index:100;
+}
+
+.loader{
+     background: url("../images/loading_1A.gif") no-repeat scroll 0 0 ;
+     /* background: url("../images/20200805182639.gif") no-repeat scroll 0 0 ; */
+     display: none;
+     height: 150px;
+     left: 50%;
+     margin-left: -75px;
+     margin-top: -100px;
+     position: fixed;
+     top: 50%;        
+     width: 150px;
+     z-index: 10000;
+}
+
+
+/* .loader {
+    display: none;
+     background: url("../images/loader-unscreen.gif") no-repeat scroll 0 0;
+    width: 1600px; height : 900px; left : 450px;
+    margin-left: 35px;
+    opacity: 0.7;
+    margin-left: 35px;
+    margin-top: -100px;
+    position: fixed;
+    top: 50%;
+    z-index: 10000;
+    height: 900px;
+    left: 340px;
+} */
+
+.dsply_none{display:none; }
+
+.responsive_tbl
+{
+	width:100%;height:470px;overflow:auto;
+}
+
+
+.responsive thead tr {
+    background: none repeat scroll 0 0 #f1f1f1;
+}
+
+
+.responsive tr {
+    background: none repeat scroll 0 0 #ffcc66;
+}
+
+
+.responsive tr.even {
+    background: none repeat scroll 0 0 #f1f1f1;
+}
+
+
+
+@media all and (max-width:770px)
+{
+ul.sub_my_fin_stat {
+    padding-top: 40px;
+}   
+body.subMenuMode .container-fluid.container_middle {
+    display: none !important;
+} 
+}
+
+/* popup css done by Smrita starts */
+
+.attn_popup{
+       background: none repeat scroll 0 0 #FFFFFF;
+    left: 50%;
+    margin-left: -250px;
+    position: fixed;
+    top: 30%;
+    width: 500px;
+       display:none;
+       z-index:2000;
+      
+}
+
+.sucess_pop{
+       width:350px;
+       margin-left: -175px;
+       z-index:1000;
+}
+
+.attn_pop_top{
+       border-bottom: 1px solid #faa727;
+    float: left;
+    padding:10px 15px;
+    width: 100%;
+      background: none repeat scroll 0 0 #faa727;
+}
+
+.attn_pop_top_lft_txt{
+       float: left;
+    font-size: 14px;
+    padding-right: 5px;
+    text-transform: uppercase;
+                color:#ffffff;
+                font-weight:600;
+}
+
+ .attn_pop_top_close{
+       background: url("../images/close_icon.png") no-repeat scroll 0 0;
+    float: right;
+    height: 12px;
+    width: 12px;
+       cursor:pointer;
+} 
+
+.attn_pop_middle{
+       float: left;
+    padding: 20px 15px;
+    width: 100%;
+       background:#fff;
+}
+.attn_pop_middle p{
+       float: left;
+    font-size: 13px;
+    margin: 5px 0 10px;
+    width: 100%;
+       line-height:17px;
+}
+
+.attn_pop_btn{
+       background: none repeat scroll 0 0 #efefef;
+    float: left;
+    padding:10px 15px;
+    width: 100%;
+}
+
+.btn_img{
+    background: none repeat scroll 0 0 #2f2e2c;
+    border: medium none;
+    border-radius: 5px;
+    color: #FFFFFF;
+    float: right;
+    font-size: 14px;
+    height: 32px;
+    line-height: 17px;
+    margin-left: 10px;
+    text-align: center;
+    text-transform: uppercase;
+    width: 100px;
+       cursor:pointer;
+       outline: none;
+}
+.popup_block{
+                position:fixed;
+                left:0;
+                top:0;
+                width:100%;
+                height:100%;
+                background:#000;
+                display:none;
+                opacity:0.5;
+                -moz-opacity: 0.50;
+                -khtml-opacity: 0.50;
+                opacity: 0.50;
+                -ms-filter:"progid:DXImageTransform.Microsoft.Alpha"(Opacity=50);
+                filter: progid:DXImageTransform.Microsoft.Alpha(opacity=50);
+                filter:alpha(opacity=50);
+                z-index:500;
+}
+
+
+/* popup css done by Smrita Ends */
+
+
+
+
+
+
+
+
+/*-----------------------------------------Alignments  edited by R.Ganesh */
+
+#sal_component > div {
+    padding-right: 15px !important;
+}
+.cumulative_table > div {
+    text-align: right;
+}
+#Med_Insurance table tbody tr td:nth-child(2) {
+    text-align: right;
+}
+#divLeave > div > div > div:nth-child(3) {
+    text-align: right;
+}
+.float-right-important {
+    float: right !important;
+}
+.text-right-important {
+    text-align: right !important;
+}
+div#Pf > div > div > label  {
+    text-align: right;
+    width: 100%;
+    
+}
+#pfComplete > .component > div {
+    text-align: right;
+}
+
+div#srvBenefit {
+    background-color: white;
+}
+
+#srvBenefit > div > div:nth-child(2) {
+    text-align: right;
+}
+div#SBP {
+    background-color: white;
+}
+#SBP > div > div:nth-child(2) {
+    text-align: right;
+    font-family: seui;
+    font-weight: 100;
+}
+div#divLeave {
+    background-color: white;
+    font-family: seui;
+    font-weight: 100;
+}
+
+div#divLeave label {
+    font-family: seui;    font-weight: 100;
+}
+#SBP label {
+    font-family:seui;
+    font-weight:100;
+}
+div#divLeave > div > div:nth-child(2) {
+    text-align: right;
+}
+
+
+div#Pension {
+    float: left;
+    width: 100%;
+    background-color: white;
+}
+
+div#divfurn {
+    float: left;
+    width: 100%;
+    font-family: seui;
+    font-weight: 100;
+	  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+div#divfurn label {
+    font-family: seui;    font-weight: 100;
+}
+
+
+
+#divStock > div .accordion_body .bottomLine > div:nth-child(3) {
+    text-align: right;
+}
+
+#divStock > div .accordion_body .bottomLine > div:nth-child(3) > label {
+    width: 100%;
+}
+
+
+
+/*Added newly on 10/May/2016*/
+#countrySalComponent > div > div {
+    padding-right: 17px !important;
+}
+#sal_component > .salaryPad {
+     padding-right: 18px !important;
+}
+#sal_component > .salaryPad.flex-between{
+     display: flex;
+    align-items: center;
+    justify-content: space-between;
+} /*added by vankudoth 8Dec23 accessbility bug fix*/
+
+/*
+body.subMenuMode .container-fluid.container_middle {
+    display: none;
+}*/
+
+/*End*/
+
+
+
+
+/** <!--vaishali 23.nov.16-->*/
+.title_bar h1
+{
+	color: #000 !important;
+	line-height: 33px !important;
+}
+
+.aboutPaddng {
+    padding-top: 12px !important;
+}
+.head_vehcial {
+    font-size: 13px;
+    font-weight: bold;
+    padding-top: 2px;
+    padding-bottom: 1px;
+}
+.font_med {
+    font-size: 13px;
+}
+.accButton {
+    background: none;
+    border: none;
+    width: 90%;
+    /* float: left; */
+    text-align: left;
+}
+button {
+    outline:none;
+}
+
+/** <!--vaishali 27.nov.16-->*/
+#feedbackLink {
+    float: left;
+}
+
+
+
+/**Added for Karuna's requirement for report generation*/
+ .SmallInputTxtBoxMandNum
+        {
+            border: 1px solid #E2E2E2;
+			width: 150px;
+			/* background-color: #FFFFE6; */
+			background-color: #ffffff;
+			box-sizing: border-box;
+			font-family: "segoe UI";
+			position: relative;
+			border-radius: 5px;
+			padding-left: 5px;
+			height: 30px;
+			font-family: sgoe_logo;
+		    color: black;
+        }
+
+.textcss
+{
+	    font-family: sgoe_logo;
+    color: black;
+}
+
+.hidescroll
+{
+		overflow-y:hidden !important;
+}
+
+#session-expiry .modal-dialog {
+    max-width: 400px;
+    margin-top: 200px;
+}
+
+#session-expiry .modal-body {
+    border: solid thin #CCC;
+    border-top: 0px;
+}
+
+#session-expiry .modal-title {
+    width: 139px;
+    padding-right: 0px;
+    float: left;
+    padding-left: 0px;
+}
+
+#session-expiry .modal-header {
+    padding-left: 15px;
+}
+
+.modal123 {
+position: fixed;
+ top: 0;
+right: 0;
+ bottom: 0;
+ left: 0;
+ z-index: 1050;
+outline: 0;
+ }
+ 
+ .line-height-1{
+line-height: 1.1;
+}
+
+img.popup_close_std.img_left_align {
+    left: -7px;
+}

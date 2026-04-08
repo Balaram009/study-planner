@@ -1,0 +1,263 @@
+//added by mohan on 10Mar2023 for SelfAuthentication implementation
+var glb_appToken = null;
+var KEYSIZE = 256;
+
+function showWelcomeMessage(username) {
+	console.log('called showWelcomeMessage() ...'+username);
+	sessionStorage.setItem("loggedInTime_finstat", new Date().toString());
+	getAppToken(callBackAppToken);
+}
+function getAppToken(callback)
+{
+	console.log('called getAppToken() ...');
+	fetch(app_config.appTokenUrl, {method: "GET"})
+     	.then(response => response.json())
+     	.then(response => callback(response))
+     	.catch(error => console.log("getAppToken call failed...."+error));
+}
+function callBackAppToken(data)
+{
+	console.log('callBackAppToken...'+data.tokenVal);
+	glb_appToken = atob(data.tokenVal);
+	var accessToken = getAccessTokenByClientId(app_config.appClientId);
+	console.log("Access token from FE..."+accessToken);
+	sessionStorage.setItem("AccessToken", accessToken);
+	/*if(sessionStorage.getItem("Loaded_finstat")=="On" && sessionStorage.getItem("userAdId_finstat")!=null && sessionStorage.getItem("userAdId_finstat")!="")
+	{
+		console.log("from callBackAppToken redirecting to myFinancial landing page ...."+sessionStorage.getItem("userSelection"));
+		var myFinPage = app_config.appLandingUrl;
+		if(sessionStorage.getItem("userSelection")=="reports")
+			myFinPage = myFinPage.replace('?declarations','?reports');
+		window.location = myFinPage;
+	}
+	else{*/
+		var adid = username.split("@")[0];
+	 	console.log("setting ADID in storage...."+adid);
+	 	sessionStorage.setItem("userAdId_finstat", encryptString(adid));
+
+		//getEmployeeContextFromGraphAPI(callFioriAPI);
+	 	//modified by mohan on 21Mar2023 for SelfAuthentication implementation
+		//callFioriAPI(username);
+	 	//window.location = app_config.appLandingUrl;//redirecting to Decl&Reports app landing page
+	 	callSOSPRTAPI(callBackSOSPRTAPI,'EXTEND');
+	//}
+}
+
+function callSOSPRTAPI(callback, type)
+{
+	var adid = sessionStorage.getItem("userAdId_finstat");
+	console.log('called callSOSPRTAPI() ...'+adid+":"+type);
+	
+	var url = null;
+	if(type=="EXTEND")
+		url = app_config.sapExtendApiUrl;
+	else 
+		url = app_config.sapTokenApiUrl;
+	
+    const options = {
+        method: "POST",
+        body: JSON.stringify({"ADID": adid})
+    };
+    console.log('request made to callSOSPRTAPI at: ' + url+":"+new Date().toString());
+    fetch(url, options)
+        .then(response => response.json())
+        .then(response => callback(response, type))
+        .catch(error => console.log("sap Session extend API call failed...."+error+"---"+adid));
+}
+function callBackSOSPRTAPI(data, type)
+{
+	console.log("callBackSOSPRTAPI status..."+type+":"+data.apiStatus+":"+data.apiMsg+":"+data.respCode+":"+data.sapToken+":"+window.location.href + "  :"+data.timestamp + "  :"+new Date().toString());
+	if(data.apiStatus.toLowerCase()==="success"){
+		sessionStorage.setItem("pageRefreshedOn_finstat", new Date().toString());
+		window.location = app_config.appLandingUrl;//redirecting to app landing page
+	}
+	else{
+		console.log("SAPTokenExtendAPI call failed..."+data.apiMsg);
+		if(data.respCode=="500"){
+			//session expired
+			console.log("calling Fiori API ...");
+			callFioriAPI();//call Fiori API to generate fresh sapToken
+		}
+		else if(data.respCode=="1500"){
+			window.location = app_config.sosOutagePage;
+		}
+		else if(data.respCode=="1600"){
+			window.location = app_config.sosMaintenancePage;
+		}
+	}
+}
+
+function callFioriAPI(){
+	var adid = adid = username.split("@")[0];
+	if(adid==null || adid==""){
+		adid = decryptData(sessionStorage.getItem("userAdId_finstat"));
+	}
+	console.log('called callFioriAPI() ...'+adid);
+	//var adid = data.graphEmpAdId; //data.graphEmpAdId.split("@")[0];
+ 	
+	//console.log('setting sessionStorage Loaded_finstat=On ...');
+	//sessionStorage.setItem("Loaded_finstat", "On");
+	
+	/*if(sessionStorage.getItem("userSelection")=="reports")
+		myFinPage = myFinPage.replace('?declarations','?reports');*/
+	
+	if(!window.location.href.toString().includes("?status=ok")){
+		var url = app_config.fioriApiUrl;
+		url = url.replace("ADIDSTR", adid.toUpperCase());
+		url = url.replace("APPLANDINGPAGE", app_config.appLandingUrl);
+		window.location.href = url;
+	}
+	else{
+		//window.location.href = app_config.appRedirectUrl;
+		window.location.href = app_config.appLandingUrl;
+	}
+}
+function getEmployeeContextFromGraphAPI(callBackAPI) 
+{
+	console.log('called getEmployeeContextFromGraphAPI() ...');
+	
+	var accessToken = getAccessTokenByClientId(app_config.appClientId);
+	if(accessToken!=null){
+		//sessionStorage.setItem("msalAccessToken_finstat", encryptString(accessToken));
+		callGraphAPIFromBackend(accessToken, callBackAPI);
+	}else{
+		alert("Session expired. Redirecting to logout page");
+		window.location.href = app_config.logOutPage;
+	}
+	
+   /* getTokenPopup(loginRequest)
+        .then(response => {
+            //callGraphAPIFromBackend(graphConfig.graphMeEndpoint, response.accessToken, updateUI);
+        	sessionStorage.setItem("msalAccessToken_finstat", response.accessToken);
+        	callGraphAPIFromBackend(graphConfig.graphMeEndpoint, response.accessToken, callFioriAPI);
+        }).catch(error => {
+            console.error("error getEmployeeContextFromGraphAPI()-"+error);
+        });*/
+}
+
+function callGraphAPIFromBackend(token, callback) {
+	console.log('called callGraphAPIFromBackend() ...'+token);
+    const options = {
+        method: "POST",
+        body: JSON.stringify({"AccessToken": encryptString(token)})
+    };
+    
+    console.log('request made to Graph API at: ' + new Date().toString());
+    fetch(app_config.graphApiUrl, options)
+        .then(response => response.json())
+        .then(response => callback(response))
+        .catch(error => console.log("Graph API call failed...."+error+"---"+token));
+} 
+
+function getAccessTokenByClientId(appClientId){
+	var val = "";
+	var accToken = null;
+	for(var i=0;i<sessionStorage.length;i++){
+		var x = window.sessionStorage.key(i);
+		if(x.includes("accesstoken-")){
+			var tmp = sessionStorage.getItem(x);
+			var browserId = JSON.parse(tmp).clientId;
+			console.log("browserIds..."+browserId);
+			
+			if(browserId==appClientId){
+				console.log("getAccessTokenByClientId found matching..."+appClientId+":"+browserId);
+				val = tmp;
+				break;
+			}
+		}
+	}
+	if(val!=null && val!="")
+		accToken = JSON.parse(val).secret;
+	console.log("getAccessTokenByClientId response..."+appClientId+":"+accToken);
+	
+	return accToken;
+}
+
+function signOut(userOption) {
+	console.log("In signOut...."+userOption+""+new Date().toString());
+	clearStorage();
+}
+
+function clearStorage()
+{
+	console.log('clearing storage and calling logout service...');
+
+	clearTimeout(pageTimerFinstat);
+	
+	fetch(app_config.logOutServlet,
+	{
+	    method: "POST"
+	}).then((response) => {});
+	
+	for (var key in sessionStorage) {
+	    if (key.endsWith('_finstat')){
+	        sessionStorage.removeItem(key);
+	        console.log("removing from session ..."+key);
+	    }
+	}
+	for (var key in localStorage) {
+	    if (key.includes(app_config.appClientId)){
+	    	localStorage.removeItem(key);
+	    	console.log("removing from local..."+key);
+		}
+	}
+	
+	//use below code only for local testing. otherwise comment it for app QA/PROD
+	/*
+	console.log('clearing storage username...'+username);
+	const account = myMSALObj.getAccountByUsername(username);
+    const logoutRequest = {
+        account: account,
+        postLogoutRedirectUri: app_config.logOutPage
+    };
+    myMSALObj.logoutRedirect(logoutRequest);*/
+    
+    sessionStorage.setItem("loggedOutTime_finstat", new Date().toString());
+	
+	//use below code for app QA/PROD. for local testing comment it
+    window.location.href = app_config.logOutPage;
+}
+
+function encryptString(plainText)
+{
+      var key_Size = KEYSIZE/32 ;
+	  var iterationCount = 1000;
+	  
+      var iv = CryptoJS.lib.WordArray.random(128/8).toString(CryptoJS.enc.Hex);
+      var salt = CryptoJS.lib.WordArray.random(128/8).toString(CryptoJS.enc.Hex);
+        
+	  var key = CryptoJS.PBKDF2(
+			    glb_appToken, 
+		  		CryptoJS.enc.Hex.parse(salt),
+		  		{ keySize: key_Size, iterations: iterationCount });
+	  
+	  var encrypted = CryptoJS.AES.encrypt(
+			    plainText,
+  				key,
+  				{ iv: CryptoJS.enc.Hex.parse(iv) }
+  		  );
+	  
+	  var cipherText = encrypted.ciphertext.toString(CryptoJS.enc.Base64);
+	  
+	  var aesEncStr = (iv + "::" + salt + "::" + cipherText);
+      var encryptStr = btoa(aesEncStr);
+      console.log(plainText+":"+encryptStr);
+      
+	  return encryptStr;
+};
+
+function decryptData(edata){
+	var aesUtil = new aesutil(256, 1000);
+	var encrData = atob(edata);
+    var cipherText = encrData.split("::");
+    var plainText = aesUtil.decrypt(cipherText[1], cipherText[0], glb_appToken, cipherText[2]);
+    return plainText;
+}
+
+/*const clearStorage = (account) => {
+for (var key in sessionStorage) {
+    if (key.startsWith(`cc.${msalConfig.auth.clientId}.${account.idTokenClaims.oid}`))
+        sessionStorage.removeItem(key);
+}
+};
+*/

@@ -1,0 +1,599 @@
+﻿body
+{  padding: 0px;
+	margin: 0px;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+}
+.FinStatMainCont
+{
+	min-width: 800px;
+}
+.table_content
+{
+	margin: 5px 0px 5px 0px;
+	border-collapse: collapse;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+}
+
+.table_content TD
+{
+	border-right: #d1eafc 1px solid;
+	padding-right: 5px;
+	border-top: #d1eafc 1px solid;
+	padding-left: 5px;
+	padding-bottom: 0px;
+	border-left: #d1eafc 1px solid;
+	padding-top: 0px;
+	border-bottom: #d1eafc 1px solid;
+	height: 21px;
+	/*text-align: left;*/
+}
+
+.table_title
+{
+	background-color: #c3d9ff;
+	text-align: center;
+	border-right: #d1eafc 1px solid;
+	padding-right: 5px;
+	border-top: #d1eafc 1px solid;
+	padding-left: 5px;
+	padding-bottom: 0px;
+	border-left: #d1eafc 1px solid;
+	padding-top: 0px;
+	border-bottom: #d1eafc 1px solid;
+}
+
+.table_caption
+{
+	padding: 0px 25px 0px 9px;
+	font-weight: bold;
+	background-color: #FFFFFF;
+	background-image: url(../IMAGES/heading_bg.gif);
+	background-repeat: repeat-x;
+	color: #FFFFFF;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+	vertical-align: middle;
+	height: 21px;
+}
+.table_caption_lnk
+{
+	padding: 0px 25px 0px 9px;
+	font-weight: normal;
+	background-color: #FFFFFF;
+	background-image: none;
+	background-repeat: no-repeat;
+	color: #000000;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+	vertical-align: middle;
+	height: 21px;
+	text-decoration: underline;
+}
+
+.table_note
+{
+	font-family: 'Trebuchet MS';
+	font-size: 11px;
+}
+.table_note_error
+{
+	font-family: 'Trebuchet MS';
+	font-size: 11px;
+	color: #FF0000;
+}
+
+.errtable_content
+{
+	border-collapse: collapse;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+	margin-right: 250px;
+	margin-left: 250px;
+	margin-top: 100px;
+}
+
+.errtable_content TD
+{
+	padding-right: 5px;
+	padding-left: 5px;
+	padding-bottom: 0px;
+	padding-top: 0px;
+	text-align: center;
+}
+.customerrtable_content
+{
+	padding-right: 5px;
+	padding-left: 5px;
+	padding-bottom: 0px;
+	padding-top: 0px;
+	text-align: center;
+}
+
+.maintable_content
+{
+	margin: 5px;
+	border-collapse: collapse;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+}
+
+.maintable_contentcell_left
+{
+	border-right: #d1eafc 1px solid;
+	padding-right: 5px;
+	border-top: #d1eafc 1px solid;
+	padding-left: 5px;
+	padding-bottom: 0px;
+	border-left: #d1eafc 1px solid;
+	padding-top: 0px;
+	border-bottom: #d1eafc 1px solid;
+	text-align: left;
+	vertical-align: top;
+}
+
+.maintable_contentcell_right
+{
+	border-right: #d1eafc 1px solid;
+	padding-right: 5px;
+	border-top: #d1eafc 1px solid;
+	padding-left: 5px;
+	padding-bottom: 0px;
+	border-left: #d1eafc 1px solid;
+	padding-top: 0px;
+	border-bottom: #d1eafc 1px solid;
+	text-align: left;
+	vertical-align: top;
+}
+
+.link_content
+{
+	font-family: 'Trebuchet MS';
+	font-size: 12px;
+	display: block;	
+	text-decoration: none;
+	width: 166px;
+	height: 24px;
+	background-color: #FFFFFF;
+	background-image: url(../IMAGES/lnkbutton.gif);
+	background-repeat: no-repeat;
+	margin-top: 2px;
+	margin-bottom: 2px;
+	color: #FFFFFF;
+	vertical-align: middle;
+	font-weight: bold;
+	padding-left: 15px;
+	padding-top: 2px;
+}
+
+.tablewithborder
+{
+	padding: 0px;
+	margin: 5px 0px 5px 0px;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+	border-collapse: collapse;
+}
+
+.tablewithborder TD
+{
+    BORDER-RIGHT: #d1eafc 1px solid;
+    BORDER-TOP: #d1eafc 1px solid;
+    BORDER-LEFT: #d1eafc 1px solid;
+    BORDER-BOTTOM: #d1eafc 1px solid;
+    HEIGHT: 21px
+}
+.table_fieldname
+{
+    PADDING-RIGHT: 5px;
+    PADDING-LEFT: 9px;
+    FONT-WEIGHT: bold;
+    WIDTH: 200px;
+    BACKGROUND-COLOR: #e5f3ff
+}
+.table_field
+{
+    PADDING-RIGHT: 5px;
+    PADDING-LEFT: 9px;
+    WIDTH: 260px
+}
+
+.servconnect
+{
+	margin: 5px 0px 5px 0px;
+	display: block;
+	height: 78px;
+	width: 174px;
+}
+
+.errtablewithborder
+{
+	padding: 0px;
+	margin: 5px 0px 5px 0px;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+	border-collapse: collapse;
+	BORDER-RIGHT: #d1eafc 1px solid;
+    BORDER-TOP: #d1eafc 1px solid;
+    BORDER-LEFT: #d1eafc 1px solid;
+    BORDER-BOTTOM: #d1eafc 1px solid;
+}
+.FinStat_textBox
+{
+	border-right: #003399 1px solid;
+	border-top: #003399 1px solid;
+	border-left: #003399 1px solid;
+	border-bottom: #003399 1px solid;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+}
+.btn_link_Content
+{
+	padding: 10px 10px 10px 0px;
+	margin: 10px 10px 10px 0px;
+	font-family: 'Trebuchet MS';
+}
+.Basic_Panel
+{
+	padding: 5px;
+	font-family: 'Trebuchet MS';
+}
+.Error_Label
+{
+	color: #FF0000;
+	font-family: 'Trebuchet MS';
+}
+.BigHeaderFont
+{
+	font-family: 'Trebuchet MS';
+	font-size: 17px;
+}
+.table_caption_bold
+{
+	font-family: 'Trebuchet MS';
+	font-weight: bold;
+	font-size: 17px;
+}
+.table_caption_bold_Main
+{
+	font-family: 'Trebuchet MS';
+	font-weight: bold;
+	font-size: 23px;
+	position:relative;
+	width:100%;
+	text-align:center;
+}
+.table_caption_bold_Main2
+{
+	font-family: 'Trebuchet MS';
+	font-weight: bold;
+	font-size: 23px;
+	position:relative;
+}
+.table_caption_bold_small
+{
+	font-family: 'Trebuchet MS';
+	font-weight: bold;
+	font-size: 13px;
+}
+.WiproLogoImage
+{
+	padding: 0px;
+	margin: 5px;
+	width: 2.5cm;
+	clear:both;
+}
+
+/*added by pushpa
+/*h1
+{
+  line-height: 15px;
+  font-weight: normal; 
+  font-size:  19px;
+  margin : 0px; 
+  padding: 0px 0px 0px;
+  
+}*/
+
+h1, h2, h3, h5, h4, h6 
+{
+ line-height: 15px;
+ font-weight: normal; 
+  font-size: 12px;
+  margin : 0px; 
+  padding: 0px 0px 0px;
+}
+/*added newly on 17 th october */
+.hidden 
+{
+position:absolute;
+left:-10000px;
+top:auto;
+width:1px;
+height:1px;
+overflow:hidden;
+}
+/* end*/
+.liproperty
+{
+	list-style-type:none;
+	list-style-image:none;
+	 margin: 0 0 0 0;
+}
+.ulproperty
+{
+	list-style-type:none;
+	list-style-image:none;
+	padding-right:1px;
+	 margin: 0 0 0 0;
+}
+
+#AACleft
+{
+	BORDER-RIGHT: #d1eafc 1px solid;
+    BORDER-TOP: #d1eafc 1px solid;
+    BORDER-LEFT: #d1eafc 1px solid;
+    BORDER-BOTTOM: #d1eafc 1px solid;
+	text-align: left;
+	vertical-align: top;
+}
+
+#AdminAccessCntrlTable
+{
+	BORDER-RIGHT: #d1eafc 1px solid;
+    BORDER-TOP: #d1eafc 1px solid;
+    BORDER-LEFT: #d1eafc 1px solid;
+    BORDER-BOTTOM: #d1eafc 1px solid;
+	font-family: 'Trebuchet MS';
+	font-size: 13px;
+	vertical-align: middle;
+}
+
+#btnSearch
+{	
+	cursor:pointer;
+}
+
+#EmpAccessGView
+{
+	width:100%;
+	font-family: 'Trebuchet MS';
+	text-align:center;	
+}
+
+#btnSubmit
+{
+	font-family: 'Trebuchet MS';
+	font-size: 12px;
+	color:White;
+	background-color:#4594D7;
+	border-color:Black;
+	border-style:outset;
+	cursor:pointer;
+}
+
+#btnBack
+{
+	font-family: 'Trebuchet MS';
+	font-size: 12px;
+	color:White;
+	background-color:#4594D7;
+	border-color:Black;
+	border-style:outset;
+	cursor:pointer;
+}
+
+#btnAUSubmit
+{
+	font-family: 'Trebuchet MS';
+	font-size: 12px;
+	color:White;
+	background-color:#4594D7;
+	border-color:Black;
+	border-style:outset;
+	cursor:pointer;
+}
+
+#btnDwnlExcel
+{
+	font-family: 'Trebuchet MS';
+	font-size: 12px;
+	color:White;
+	background-color:#4594D7;
+	border-color:Black;
+	border-style:outset;
+	cursor:pointer;
+}
+
+
+
+
+/* Newly added by Suraj on 10/05/2016*/
+.SStable_content
+{
+	margin: 0px 0px 0px 0px;
+	border-collapse: collapse;
+	font-family: Arial;
+    /*font-weight:bold;*/
+	font-size: 18px;
+    
+}
+.SSmaintable_content
+{
+	margin: 0px 0px 0px 0px;
+	border-collapse: collapse;
+	font-family: Arial;
+    /*font-weight:bold;*/
+	font-size: 18px;
+}
+.SSFinStatMainCont
+{
+	min-width: 900px;
+}
+.SSMG_content
+{
+	margin: 0px 0px 0px 0px;
+	border-collapse: collapse;
+	font-family: Arial;
+    font-weight:bolder;
+	font-size: 18px;
+    color:black;
+    
+}
+
+.web_dialog_overlay
+        {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            background: #000000;
+            opacity: .80;
+            filter: alpha(opacity=15);
+            -moz-opacity: .15;
+            z-index: 101;
+            display: none;
+        }
+        .web_dialog
+        {
+            display: none;
+            position: fixed;
+            width: 500px;
+            height: 387px;
+            top: 50%;
+            left: 50%;
+            margin-left: -250px;
+            background-color: #ffffff;
+            /*border: 2px solid #336699;*/
+            padding: 0px;
+            z-index: 102;
+            font-family: Verdana;
+            font-size: 10pt;
+             margin-top: -179px;
+        }
+        .ssweb_dialog
+        {
+            display: none;
+            position: fixed;
+            width: 372px;
+            /*height: 150px;*/
+            top: 50%;
+            left: 50%;
+            margin-left: -186px;
+            margin-top: -100px;
+            background-color: #ffffff;
+            /*border: 2px solid #336699;*/
+            padding: 0px;
+            z-index: 102;
+            font-family: Verdana;
+            font-size: 10pt;
+        }
+        .ssweb_dialog_overlay
+        {
+            position: fixed;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            height: 100%;
+            width: 100%;
+            margin: 0;
+            padding: 0;
+            background: #000000;
+            opacity: .80;
+            filter: alpha(opacity=15);
+            -moz-opacity: .15;
+            z-index: 101;
+            display: none;
+        }
+        .ssweb_dialog_title
+        {
+            border-bottom: solid 2px #faa727;
+            background-color: #faa727;
+            padding: 4px;
+            color: #fff;
+           
+        }
+        .web_dialog_title
+        {
+            border-bottom: solid 2px #faa727;
+            background-color: #faa727;
+            padding: 4px;
+            color: White;
+            font-weight:bold;
+        }
+        .ssweb_dialog_title a
+        {
+            color: White;
+            text-decoration: none;
+        }
+        .web_dialog_title a
+        {
+            color: White;
+            text-decoration: none;
+        }
+        .align_right
+        {
+            text-align: right;
+        }
+.btnclass
+{
+	width: 117px;
+    border-radius: 6px;
+    color: white;
+    padding: 5px 0px;
+    border: none;
+    min-width: 65px;
+    text-transform: uppercase;
+    margin: 0px;
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-right: 0px;
+    background: -webkit-linear-gradient(top, #4a4d56, #202028);
+    background: -moz-linear-gradient(top, #4a4d56, #202028);
+    background: -ms-linear-gradient(top, #4a4d56, #202028);
+    background: -o-linear-gradient(top, #4a4d56, #202028);
+    background-color: black;
+    cursor: pointer;
+}
+.btnClosebutton 
+{
+    color: #fff;
+    background: #faa727 !important;
+    border: 0;
+}
+@media screen and (-ms-high-contrast: active), (-ms-high-contrast: none) {
+	.btnClosebutton {  background: #faa727 !important; }
+}
+.okBut {
+    width: 78px;
+}
+.btn_right {
+    float: right;
+    /*margin-right: 90px;*/
+}
+.scrollHide {
+    overflow: hidden;
+    /*overflow-y: hidden;*/
+}
+.popBtnStyle {
+    width: 100%;
+    float: left;
+    text-align: center;
+    padding: 0;
+    padding-right: 18px;
+    height: 10px;
+    bottom: 29px;
+    position: absolute;
+}
+ /*End*/
+ .hidescroll
+{
+		overflow-y:hidden !important;
+}

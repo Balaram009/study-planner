@@ -1,0 +1,456 @@
+/*Shahabaz start*/
+
+
+.declared_asset .space{
+	height:10px;
+	background-color:#eff6fc;
+}
+
+/*Provident fund start*/
+
+
+
+.provident_fund >div >div.row
+{
+	margin-left:0px;
+	margin-right:0px;
+}
+.provident_fund .component_container{
+	background: white;
+}
+
+
+.provident_fund .component {
+position: relative;
+background-color: #EAEAEA;
+min-height: 15px;
+padding:5px 0px;
+}
+
+
+.pension .component {
+position: relative;
+background-color: #EAEAEA;
+min-height: 15px;
+padding:5px 0px;
+}
+.pension .form .bottomline {
+	
+}
+
+.component div {
+	font-family:sgoe_logo;
+	color:#000;
+}
+.component div div {
+	float:left;
+}
+
+.provident_fund .border{	
+border-right: 1px solid #BBBBBB;
+}
+
+.provident_fund .component_table {
+	background-color:#ffffff;
+}
+
+.provident_fund .bottomLine
+{
+ border-bottom:solid 1px #eee;
+ padding-top:2px;
+ padding-bottom:2px; 
+ font-family:seui;
+}
+
+.provident_fund .bottomLine label{
+font-weight: inherit;
+}
+
+
+/*provident fund end*/
+
+
+
+/* Pension start*/
+
+
+.pension
+{
+	
+}
+.pension .logo_txt
+{
+	font-family:sgoe_logo;
+	font-size:14px;
+	color:white;
+}
+
+.pension .sal_component {
+background-color: #EAEAEA;
+}
+
+.pension .padding {
+padding: 10px 0px;
+}
+
+.sal_component div div {
+	float:right;
+}
+
+.pension .sal_component_table {
+	background-color:#ffffff;
+}
+
+.pension .bottomLine
+{
+ border-bottom:solid 1px #F7F7F7;;
+ padding-bottom:2px; 
+ font-family:seui;
+}
+
+.pension .bottomLine label{
+font-weight: 100;
+}
+/*Pension End*/
+
+
+/* Move Car start*/
+
+.move_car .logo_txt
+{
+	font-family:sgoe_logo;
+	font-size:14px;
+	color:white;
+}
+
+.move_car .car_component {
+	position: relative;
+	background-color:#EAEAEA;
+	height:30px;
+	margin-top: 10px;
+}
+.car_component div {
+	font-family:sgoe_logo;
+	font-size:14px;
+	color:#000;
+	top:5px;
+}
+.car_component div div {
+	float:right;
+}
+
+.move_car .car_component_table {
+	background-color:#ffffff;
+}
+
+.move_car .component_container{
+
+background:white;
+}
+
+.move_car .padding{
+padding: 2% 5% 2% 5%;	
+}
+
+.move_car .bottomLine
+{
+ border-bottom:solid 1px #F7F7F7;;
+ padding-bottom:2px; 
+}
+
+.move_car .bottomLine label{
+margin-left: -4%;
+font-weight: 100;
+font-family: seui;
+}
+
+
+
+/*Move car End*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*column 2 starts here*/
+ /* Declared asset strat*/
+ .col2 .h4style {
+  font-family: sans-serif;
+  font-size: 14px;
+  font-weight: 600; 
+  background-color: #B7E1F3;
+  height: 30px;
+ }
+ .col2 .img{
+  margin-left:265px;
+ }
+ .col2 .image {
+  width: 20px;
+  height: 20px;
+  background-image: url(../images/down_arrow2.png);
+  background-size: 14px 10px;
+  background-repeat: no-repeat;
+  margin-left: 528px;
+  margin-top: -10px;
+ }
+ .col2 .image:focus {
+  width: 20px;
+  height: 14px;
+  background-image: url(../images/up_arrow2.png);
+  background-size: 14px 10px;
+  background-repeat: no-repeat;
+  margin-left: 528px;
+  margin-top: -10px;
+ }
+ 
+/*Accordion style start*/
+
+.accordion_container 
+{
+ padding-right: 0px;
+ padding-left: 0px;
+ padding-top: 15px;
+}
+.accordion_head 
+{
+ background: #B7E1F3;
+ color: black;
+ cursor: pointer;
+ font-family: seui;
+ margin: 0 0 6px 0;
+ padding: 9px 11px;
+}
+.accordion_head div {
+display: inline-flex;
+padding-left: 5px;
+padding-right: 5px;
+}
+.accordion_body 
+{
+    background: transparent;
+}
+.accordion_body form
+{
+    background: white;
+    margin-top:10px;
+}
+.accordion_body p
+{
+    padding: 5px;
+    margin: 0px;
+}
+.plusminus
+{
+    float:right;
+}
+.bottomLine
+{
+ border-bottom:solid 1px #F7F7F7;;
+ padding-bottom:2px; 
+}
+
+.sradio
+{
+ margin-left: -8px !important;
+} 
+.rlabel
+{
+ margin-left:1px !important;
+ margin-right:2px !important;
+}
+.line
+{
+ padding: 3% 4% 2% 4%; 
+}
+.accordion_container label 
+{
+ display: inline-block;
+ max-width: 100%;
+ margin-bottom: 4px;
+ margin-left: -4%;
+ font-weight: 400;
+ font-size: 12px;
+}
+.col2 .Accsection
+{
+ width:210% !important; 
+}
+.col2 .accordian
+{
+ background-color:#CCC; 
+}
+/*Accordion style end*/
+  
+ 
+.but 
+{
+ margin-left: 83%;
+ padding: 1%;
+}
+
+.buttonsub
+{
+ width: 12%;
+ border-radius: 6px;
+ background-color: rgb(100, 95, 95);
+ color: white;
+ padding:5px 0px;
+ border:none;
+}
+
+/* Added by Rakshith for logout button */
+.logoutImg {
+padding: 5px 0px 0px 0px;
+width: 35px;
+height: 40px;
+}
+
+.accDiv:focus img
+{ 
+ background-image:url(../images/up_arrow2.png);
+ margin-left:265px; 
+}
+.col2 .h4style:focus
+{
+ font-family: sans-serif;
+ font-size: 14px;
+ font-weight: 600;
+ background-color: #A9D9A8;
+ height: 30px;
+}
+.col2 .accDiv
+{
+ padding: 6px;
+ margin-left: 8px; 
+}
+
+@media all and (max-width: 765px)
+{
+.but 
+{
+ margin-left: 65%;
+ padding: 2%;
+}
+.addasset .but 
+{
+ margin-left: 64%;
+ padding: 2%;
+}
+}
+
+/* Declared asset End*/
+ 
+/*coloumn 2 ends here*/
+
+/*column 3 starts here */
+.col3 .inputdiv
+{
+ margin-left:-13%; 
+}
+.col3 .input
+{
+ height: 37px;
+ width: 241px;
+ padding-left: 10px;
+ font-size: 11px;
+ font-weight: bold;
+}  
+/*column 3 Ends here */
+
+/*add Asset start */
+.addasset .select
+{
+ width: 89%;
+ height: 29px;
+ border: 1px solid #C8DAE7;
+ border-radius: 6px;
+}
+.addasset .assetDiv
+{
+ padding: 2% 1% 1% 3%;
+}
+.addasset label
+{
+ display: inline-block;
+ max-width: 100%;
+ margin: 3% 0% 3% 1%;
+ font-weight: 700;
+ color: #1E1F20;
+}
+.addasset .input
+{
+ width: 88%;
+ height: 29px;
+ border: 1px solid #C8DAE7;
+ border-radius: 6px;
+}
+.addasset .but 
+{
+ margin-left: 77%;
+ padding: 1%;
+}
+.addasset .buttonsub {
+width: 60%;
+border-radius: 6px;
+background-color: rgb(100, 95, 95);
+color: white;
+padding: 5px 0px;
+border:none;
+}
+/*add Asset End*/
+
+/*custom select start*/
+.custom-dropdown::before,  .custom-dropdown::after {
+ content: ""; 
+position: absolute;
+-webkit-appearance: none; 
+}
+.custom-dropdown--red {
+-webkit-appearance: none;
+-moz-appearance: none;
+appearance: none;
+cursor: pointer;
+background: #DAFAF9 url('../images/dropdown_arrow.png') no-repeat right;
+
+}
+.select
+{
+background: #FFFFFF url('../images/dropdown_arrow.png') no-repeat right;
+background-size: contain;
+width: 89%;
+height: 29px;
+border: 1px solid #C8DAE7;;
+border-radius: 7px;
+-webkit-appearance: none;
+-moz-appearance: none;
+appearance: none;
+cursor: pointer;
+}
+/*custom select end*/
+
+
+.declared_asset .accordion_body .head .img_topleft{
+	position:absolute;
+	top:-7px;
+}
+.declared_asset .accordion_body .head .text{
+padding-right: 0px;
+margin-left: 30px;
+font-weight: bold;
+position: relative;
+font-size: 14px;
+}
+
+
+/*Shahabaz End*/
